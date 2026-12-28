@@ -1,138 +1,110 @@
 [
-  {
-    "id": "ratchet_38",
-    "cat": "sockets",
-    "name_ar": "يد ربط (راتشت) 3/8 إنش",
-    "name_en": "3/8\" Ratchet Wrench",
-    "spec": "72T / Reversible",
-    "icon": "ratchet"
-  },
-  {
-    "id": "sock_8mm",
-    "cat": "sockets",
-    "name_ar": "حبة 8 مم (عميقة وعادية)",
-    "name_en": "8mm Socket (Std/Deep)",
-    "spec": "6-Point Cr-V",
-    "icon": "socket"
-  },
-  {
-    "id": "sock_10mm",
-    "cat": "sockets",
-    "name_ar": "حبة 10 مم (الأكثر استخداماً)",
-    "name_en": "10mm Socket (Std/Deep)",
-    "spec": "6-Point Cr-V",
-    "icon": "socket"
-  },
-  {
-    "id": "sock_12mm",
-    "cat": "sockets",
-    "name_ar": "حبة 12 مم (تويوتا أساسي)",
-    "name_en": "12mm Socket (Toyota Core)",
-    "spec": "6-Point Cr-V",
-    "icon": "socket"
-  },
-  {
-    "id": "sock_14mm",
-    "cat": "sockets",
-    "name_ar": "حبة 14 مم (دفرنس/شاصي)",
-    "name_en": "14mm Socket",
-    "spec": "6-Point Cr-V",
-    "icon": "socket"
-  },
-  {
-    "id": "ext_38",
-    "cat": "sockets",
-    "name_ar": "توصيلة حبات 3/8 (قصيرة وطويلة)",
-    "name_en": "3/8\" Extension Bars",
-    "spec": "3\" / 6\" / 10\"",
-    "icon": "ext"
-  },
-  {
-    "id": "torque_wrench",
-    "cat": "sockets",
-    "name_ar": "مفتاح عزم (Torque Wrench)",
-    "name_en": "Torque Wrench (3/8\" or 1/2\")",
-    "spec": "Nm / ft-lb",
-    "icon": "torque"
-  },
-  {
-    "id": "flat_screwdriver",
-    "cat": "hand",
-    "name_ar": "طقم مفكات (عادة + مربع)",
-    "name_en": "Screwdriver Set (Flat/Phillips)",
-    "spec": "Magnetic Tip",
-    "icon": "driver"
-  },
-  {
-    "id": "clean_rag",
-    "cat": "hand",
-    "name_ar": "مناديل / خرق ورشة + بخاخ منظف",
-    "name_en": "Shop Rags & Cleaner",
-    "spec": "Lint-free",
-    "icon": "rag"
-  },
-  {
-    "id": "multimeter",
-    "cat": "electrical",
-    "name_ar": "ملتميتر رقمي (Digital Multimeter)",
-    "name_en": "Digital Multimeter (DC V/Ω/A)",
-    "spec": "Auto-Range",
-    "icon": "meter"
-  },
-  {
-    "id": "soldering_iron",
-    "cat": "electrical",
-    "name_ar": "كاوية لحام + قصدير + فلكس",
-    "name_en": "Soldering Iron + Solder/Flux",
-    "spec": "Electronics/Wiring",
-    "icon": "iron"
-  },
-  {
-    "id": "crimper",
-    "cat": "electrical",
-    "name_ar": "زرادية كبس تيرمنال وتعرية أسلاك",
-    "name_en": "Wire Stripper & Ratchet Crimper",
-    "spec": "AWG 22–10",
-    "icon": "crimp"
-  },
-  {
-    "id": "heat_shrink",
-    "cat": "electrical",
-    "name_ar": "شرنك حراري + جرجور حماية",
-    "name_en": "Heat-Shrink Tubing & Split Loom",
-    "spec": "3:1 Adhesive",
-    "icon": "loom"
-  },
-  {
-    "id": "obd2_bt",
-    "cat": "diagnostic",
-    "name_ar": "قطعة فحص OBD2 بلوتوث / سلكي (OTG)",
-    "name_en": "OBD2 Adapter (BT / USB-OTG)",
-    "spec": "Car Scanner / Techstream",
-    "icon": "obd"
-  },
-  {
-    "id": "test_light",
-    "cat": "diagnostic",
-    "name_ar": "لمبة فحص 12V / Logic Probe",
-    "name_en": "12V Test Light / Circuit Probe",
-    "spec": "Low-draw LED",
-    "icon": "probe"
-  },
-  {
-    "id": "jack_stands",
-    "cat": "safety",
-    "name_ar": "جحوش أمان (Jack Stands) ×2",
-    "name_en": "Jack Stands (Pair)",
-    "spec": "3-Ton Minimum",
-    "icon": "stand"
-  },
-  {
-    "id": "wheel_chocks",
-    "cat": "safety",
-    "name_ar": "صدّادات كفرات (Wheel Chocks)",
-    "name_en": "Wheel Chocks",
-    "spec": "Heavy Rubber",
-    "icon": "chock"
-  }
+  { "id": "sock_8_sh", "cat": "sockets", "name_ar": "حبة 8 مم عادية", "name_en": "8mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_8_sh.webp", "usage_ar": "فك مسامير الكويلات وغطاء البلوف والبطارية في الفورد والربع.", "usage_en": "Ignition coils, valve covers, and battery clamps." },
+  { "id": "sock_8_dp", "cat": "sockets", "name_ar": "حبة 8 مم عميقة", "name_en": "8mm Deep Socket", "spec": "3/8\" Dr · 6-Pt Deep", "img": "./assets/tools/sock_8_dp.webp", "usage_ar": "الوصول لمسامير غطاء المكينة والقواعد الغائرة.", "usage_en": "Deep recessed fasteners on covers and brackets." },
+  { "id": "sock_10_sh", "cat": "sockets", "name_ar": "حبة 10 مم عادية", "name_en": "10mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_10_sh.webp", "usage_ar": "الأكثر استخداماً بالربع والفورد: البطارية، الرديتر، الفلاتر، والهواية.", "usage_en": "Most used: battery, radiator, airbox, and brackets." },
+  { "id": "sock_10_dp", "cat": "sockets", "name_ar": "حبة 10 مم عميقة", "name_en": "10mm Deep Socket", "spec": "3/8\" Dr · 6-Pt Deep", "img": "./assets/tools/sock_10_dp.webp", "usage_ar": "أصابع البطارية ومسامير الصاج الطويلة.", "usage_en": "Battery terminals and long studs." },
+  { "id": "sock_12_sh", "cat": "sockets", "name_ar": "حبة 12 مم عادية", "name_en": "12mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_12_sh.webp", "usage_ar": "أساسية في تويوتا لاندكروزر: قواعد المكينة والرديتر والداخلية.", "usage_en": "Toyota LC70 standard: brackets, radiator, interior." },
+  { "id": "sock_12_dp", "cat": "sockets", "name_ar": "حبة 12 مم عميقة", "name_en": "12mm Deep Socket", "spec": "3/8\" Dr · 6-Pt Deep", "img": "./assets/tools/sock_12_dp.webp", "usage_ar": "مسامير قواعد الشكمان والملحقات بالربع.", "usage_en": "Deep 12mm studs on LC70 accessories." },
+  { "id": "sock_13_sh", "cat": "sockets", "name_ar": "حبة 13 مم عادية", "name_en": "13mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_13_sh.webp", "usage_ar": "شائعة في فورد كراون فيكتوريا (الثروتل، البكرات، والدينمو).", "usage_en": "Common on Crown Vic (throttle body, pulleys, alt)." },
+  { "id": "sock_14_sh", "cat": "sockets", "name_ar": "حبة 14 مم عادية", "name_en": "14mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_14_sh.webp", "usage_ar": "صرة الزيت (تويوتا) ومسامير الكليبر والشاصي بالربع.", "usage_en": "Toyota drain plug, caliper pins, chassis bolts." },
+  { "id": "sock_15_sh", "cat": "sockets", "name_ar": "حبة 15 مم عادية", "name_en": "15mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_15_sh.webp", "usage_ar": "مشد السير وصواميل الكفرات/العفشة في الفورد.", "usage_en": "Belt tensioner and chassis bolts on Ford." },
+  { "id": "sock_16_sh", "cat": "sockets", "name_ar": "حبة 16 مم عادية", "name_en": "16mm Shallow Socket", "spec": "3/8\" Dr · 6-Pt", "img": "./assets/tools/sock_16_sh.webp", "usage_ar": "صرة زيت الفورد (أو 16 مم/5/8) وبعض مسامير التعليق.", "usage_en": "Ford drain plug / suspension bolts." },
+  { "id": "sock_17_sh", "cat": "sockets", "name_ar": "حبة 17 مم عادية", "name_en": "17mm Shallow Socket", "spec": "1/2\" Dr · 6-Pt", "img": "./assets/tools/sock_17_sh.webp", "usage_ar": "مسامير الكليبر والمساعدات في الربع.", "usage_en": "Caliper brackets and shocks on LC70." },
+  { "id": "sock_18_sh", "cat": "sockets", "name_ar": "حبة 18 مم عادية", "name_en": "18mm Shallow Socket", "spec": "1/2\" Dr · 6-Pt", "img": "./assets/tools/sock_18_sh.webp", "usage_ar": "مسامير العفشة والكليبر في الكراون فيكتوريا.", "usage_en": "Suspension and caliper bolts on Crown Vic." },
+  { "id": "sock_19_sh", "cat": "sockets", "name_ar": "حبة 19 مم عادية", "name_en": "19mm Shallow Socket", "spec": "1/2\" Dr · 6-Pt", "img": "./assets/tools/sock_19_sh.webp", "usage_ar": "صواميل الكفرات (فورد/تويوتا حسب الصامولة) والشاصي.", "usage_en": "Lug nuts and heavy chassis fasteners." },
+  { "id": "sock_21_imp", "cat": "sockets", "name_ar": "حبة 21 مم صدمات", "name_en": "21mm Impact Socket", "spec": "1/2\" Dr · Impact", "img": "./assets/tools/sock_21_imp.webp", "usage_ar": "فك صواميل كفرات اللاندكروزر الربع.", "usage_en": "LC70 lug nuts." },
+  { "id": "sock_24_dp", "cat": "sockets", "name_ar": "حبة 24 مم (دفرنس)", "name_en": "24mm Socket", "spec": "1/2\" Dr · 6-Pt", "img": "./assets/tools/sock_24_dp.webp", "usage_ar": "صرة تعبئة وتفريغ زيت الدفرنس والدبل في الربع.", "usage_en": "LC70 differential & transfer case drain/fill plugs." },
+
+  { "id": "ratchet_14", "cat": "ratchets_torque", "name_ar": "يد راتشت 1/4 إنش", "name_en": "1/4\" Ratchet Wrench", "spec": "72T · Reversible", "img": "./assets/tools/ratchet_14.webp", "usage_ar": "للمسامير الصغيرة والأماكن الضيقة خلف الطبلون وحول المكينة.", "usage_en": "Small fasteners and tight interior spaces." },
+  { "id": "ratchet_38", "cat": "ratchets_torque", "name_ar": "يد راتشت 3/8 إنش", "name_en": "3/8\" Ratchet Wrench", "spec": "72T · Reversible", "img": "./assets/tools/ratchet_38.webp", "usage_ar": "اليد الأساسية لأغلب شغل الصيانة الدورية والميكانيكا الخفيفة.", "usage_en": "Primary ratchet for general engine/maintenance work." },
+  { "id": "ratchet_12", "cat": "ratchets_torque", "name_ar": "يد راتشت 1/2 إنش", "name_en": "1/2\" Ratchet Wrench", "spec": "72T · Heavy Duty", "img": "./assets/tools/ratchet_12.webp", "usage_ar": "للمسامير الكبيرة، العفشة، الكليبر، وصواميل الكفرات.", "usage_en": "Heavy duty fasteners, suspension, and brakes." },
+  { "id": "breaker_12", "cat": "ratchets_torque", "name_ar": "يد عزم / بايب فك 1/2", "name_en": "1/2\" Breaker Bar", "spec": "24\" / 600mm", "img": "./assets/tools/breaker_12.webp", "usage_ar": "فك المسامير المجيّمة (الكفرات، العفشة، صرة الدفرنس) بدون كسر الراتشت.", "usage_en": "Loosening seized lug nuts and suspension bolts." },
+  { "id": "torque_38", "cat": "ratchets_torque", "name_ar": "مفتاح عزم 3/8 إنش", "name_en": "3/8\" Torque Wrench", "spec": "10–100 Nm", "img": "./assets/tools/torque_38.webp", "usage_ar": "شد البواجي، غطاء البلوف، صرة الزيت، والكليبر بدقة.", "usage_en": "Precision torque for spark plugs, valve covers, drain plugs." },
+  { "id": "torque_12", "cat": "ratchets_torque", "name_ar": "مفتاح عزم 1/2 إنش", "name_en": "1/2\" Torque Wrench", "spec": "40–210 Nm", "img": "./assets/tools/torque_12.webp", "usage_ar": "شد صواميل الكفرات ومسامير العفشة الرئيسية.", "usage_en": "Lug nuts and heavy chassis torque specs." },
+  { "id": "ext_38_set", "cat": "ratchets_torque", "name_ar": "طقم توصيلات حبات 3/8", "name_en": "3/8\" Extension Bar Set", "spec": "3\" / 6\" / 10\"", "img": "./assets/tools/ext_38_set.webp", "usage_ar": "الوصول للبواجي والمسامير العميقة في الربع والفورد.", "usage_en": "Reaching recessed spark plugs and deep bolts." },
+  { "id": "ujoint_38", "cat": "ratchets_torque", "name_ar": "مفصل مرن (ركبة) 3/8", "name_en": "3/8\" Universal Joint", "spec": "Swivel Adapter", "img": "./assets/tools/ujoint_38.webp", "usage_ar": "فك المسامير المائلة في زوايا المكينة والشكمان.", "usage_en": "Angled fasteners around engine bay." },
+
+  { "id": "wrench_8", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 8 مم", "name_en": "8mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_8.webp", "usage_ar": "تنسيم الفرامل ومسامير أصابع البطارية الصغيرة.", "usage_en": "Bleeder screws and small clamps." },
+  { "id": "wrench_10", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 10 مم", "name_en": "10mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_10.webp", "usage_ar": "أكثر مفتاح يُستخدم في كلا السيارتين.", "usage_en": "Most used wrench on both vehicles." },
+  { "id": "wrench_12", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 12 مم", "name_en": "12mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_12.webp", "usage_ar": "أساسي للربع 2006 (الأبواب، الشاصي، قواعد الكبوت).", "usage_en": "Essential for LC70 bolts." },
+  { "id": "wrench_13", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 13 مم", "name_en": "13mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_13.webp", "usage_ar": "أساسي للكراون فيكتوريا (الثروتل، البكرات).", "usage_en": "Essential for Crown Vic bolts." },
+  { "id": "wrench_14", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 14 مم", "name_en": "14mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_14.webp", "usage_ar": "صواميل الكليبر والملحقات بالربع.", "usage_en": "Caliper pins and LC70 brackets." },
+  { "id": "wrench_17", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 17 مم", "name_en": "17mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_17.webp", "usage_ar": "تثبيت مسامير العفشة والدركسون بالربع.", "usage_en": "Suspension counter-holding on LC70." },
+  { "id": "wrench_19", "cat": "wrenches", "name_ar": "مفتاح مختوم/مفتوح 19 مم", "name_en": "19mm Combination Wrench", "spec": "Cr-V", "img": "./assets/tools/wrench_19.webp", "usage_ar": "أعمال العفشة الثقيلة والمقصات.", "usage_en": "Heavy chassis and control arms." },
+  { "id": "wrench_adj", "cat": "wrenches", "name_ar": "مفتاح إنجليزي (سبانة متغيرة)", "name_en": "Adjustable Wrench", "spec": "10\" / 250mm", "img": "./assets/tools/wrench_adj.webp", "usage_ar": "استخدام عام وتثبيت الصواميل الكبيرة مؤقتاً.", "usage_en": "General purpose utility wrench." },
+  { "id": "wrench_flare", "cat": "wrenches", "name_ar": "مفتاح مواسير فرامل (Flare)", "name_en": "Flare Nut Wrench", "spec": "10mm × 11mm", "img": "./assets/tools/wrench_flare.webp", "usage_ar": "فك ليات الفرامل والدركسون بدون تجريح الصامولة.", "usage_en": "Brake lines without rounding nuts." },
+
+  { "id": "pliers_comb", "cat": "pliers", "name_ar": "زرادية عادية (كومبينيشن)", "name_en": "Combination Pliers", "spec": "8\" Insulated", "img": "./assets/tools/pliers_comb.webp", "usage_ar": "سحب وقص الأسلاك وتثبيت القطع الصغيرة.", "usage_en": "Gripping, twisting, and cutting." },
+  { "id": "pliers_needle", "cat": "pliers", "name_ar": "زرادية بوز طويل (زردية سنان)", "name_en": "Long Nose Pliers", "spec": "6\" / 8\"", "img": "./assets/tools/pliers_needle.webp", "usage_ar": "سحب الفيوزات والكلبسات في الأماكن الضيقة.", "usage_en": "Pulling fuses and clips in tight bays." },
+  { "id": "pliers_cutter", "cat": "pliers", "name_ar": "قطّاعة أسلاك (قصف)", "name_en": "Diagonal Side Cutters", "spec": "6\" Flush Cut", "img": "./assets/tools/pliers_cutter.webp", "usage_ar": "قص الأسلاك والمرابط البلاستيكية بدقة.", "usage_en": "Cutting wires and zip ties flush." },
+  { "id": "pliers_lock", "cat": "pliers", "name_ar": "زرادية كبس (فايس جريب)", "name_en": "Locking Pliers (Vise-Grip)", "spec": "10\" Curved Jaw", "img": "./assets/tools/pliers_lock.webp", "usage_ar": "تثبيت المسامير المكسورة أو التالفة وقت الفك.", "usage_en": "Clamping stripped or rounded bolts." },
+  { "id": "pliers_wp", "cat": "pliers", "name_ar": "زرادية مواسير (كبرا)", "name_en": "Water Pump Pliers", "spec": "10\" Adjustable", "img": "./assets/tools/pliers_wp.webp", "usage_ar": "فك قفزان ليات الرديتر والمكيف الكبيرة.", "usage_en": "Large hose clamps and fittings." },
+  { "id": "pliers_snap", "cat": "pliers", "name_ar": "زرادية تيل (سيركليب)", "name_en": "Snap Ring Pliers Set", "spec": "Internal/External", "img": "./assets/tools/pliers_snap.webp", "usage_ar": "فك وتركيب تيل الأقفال في العفشة والكمبروسر.", "usage_en": "Retaining clips and snap rings." },
+
+  { "id": "drv_set", "cat": "screwdrivers_bits", "name_ar": "طقم مفكات (عادة + مربع)", "name_en": "Magnetic Screwdriver Set", "spec": "PH0-3 / SL3-8", "img": "./assets/tools/drv_set.webp", "usage_ar": "فك الديكورات، قفزان الهواء، والطبلون.", "usage_en": "Interior panels, hose clamps, trim." },
+  { "id": "drv_stubby", "cat": "screwdrivers_bits", "name_ar": "مفك قصير (دبوس)", "name_en": "Stubby Screwdriver", "spec": "PH2 & SL6", "img": "./assets/tools/drv_stubby.webp", "usage_ar": "الأماكن الضيقة جداً داخل الكبوت والطبلون.", "usage_en": "Tight clearance areas." },
+  { "id": "bits_hex", "cat": "screwdrivers_bits", "name_ar": "طقم ألنكي (Hex Key)", "name_en": "Metric Hex Key Set", "spec": "1.5–10 mm", "img": "./assets/tools/bits_hex.webp", "usage_ar": "مسامير الألنكي في الإكسسوارات والكهرباء.", "usage_en": "Allen bolts on accessories." },
+  { "id": "bits_torx", "cat": "screwdrivers_bits", "name_ar": "طقم نجمة (Torx)", "name_en": "Torx Bit Set", "spec": "T10–T50", "img": "./assets/tools/bits_torx.webp", "usage_ar": "ضروري في الكراون فيكتوريا (حساس الهواء MAF والداخلية).", "usage_en": "Crucial for Ford MAF sensor & interior trim." },
+  { "id": "pick_set", "cat": "screwdrivers_bits", "name_ar": "طقم شوك (خطافات ديكور/أورنج)", "name_en": "Pick and Hook Set", "spec": "4-Piece Steel", "img": "./assets/tools/pick_set.webp", "usage_ar": "فك الجلب (O-Rings) وفتح أقفال الأفياش الكهربائية.", "usage_en": "O-rings and releasing connector tabs." },
+
+  { "id": "elec_strip", "cat": "auto_electrical", "name_ar": "زرادية تعرية أسلاك تلقائية", "name_en": "Auto Wire Stripper", "spec": "AWG 22–10", "img": "./assets/tools/elec_strip.webp", "usage_ar": "تعرية أسلاك الضفيرة بدون قطع الشعيرات النحاسية.", "usage_en": "Stripping harness wire cleanly." },
+  { "id": "elec_crimp", "cat": "auto_electrical", "name_ar": "زرادية كبس تيرمنال بسقاطة", "name_en": "Ratcheting Wire Crimper", "spec": "AWG 22–10", "img": "./assets/tools/elec_crimp.webp", "usage_ar": "كبس رؤوس الحلقات (Ring Terminals) بإحكام وأمان.", "usage_en": "Crimping ring and spade terminals." },
+  { "id": "elec_shrink", "cat": "auto_electrical", "name_ar": "شرنك حراري لاصق (مقاسات)", "name_en": "Adhesive Heat Shrink Kit", "spec": "3:1 Dual-Wall", "img": "./assets/tools/elec_shrink.webp", "usage_ar": "عزل وحماية لحام الأسلاك من الرطوبة والحرارة.", "usage_en": "Weatherproof splice insulation." },
+  { "id": "elec_loom", "cat": "auto_electrical", "name_ar": "جرجور حماية أسلاك مشقوق", "name_en": "Split Wire Loom Tubing", "spec": "6/10/13 mm", "img": "./assets/tools/elec_loom.webp", "usage_ar": "تغليف وتنظيم التمديدات الإضافية في الحوض.", "usage_en": "Routing & shielding auxiliary harnesses." },
+  { "id": "elec_tape", "cat": "auto_electrical", "name_ar": "تيب قماش حراري للضفاير", "name_en": "Tesa Cloth Harness Tape", "spec": "High-Temp", "img": "./assets/tools/elec_tape.webp", "usage_ar": "تغليف الضفاير بنفس جودة الوكالة بدون سيولة غراء.", "usage_en": "OEM-style harness wrapping." },
+  { "id": "elec_fuse_pull", "cat": "auto_electrical", "name_ar": "ماسك فيوزات (سيارات)", "name_en": "Fuse Puller Tool", "spec": "Mini/Std/Maxi", "img": "./assets/tools/elec_fuse_pull.webp", "usage_ar": "سحب الفيوزات بدون خدش أو كسر القاعدة.", "usage_en": "Safe fuse extraction." },
+  { "id": "elec_terminals", "cat": "auto_electrical", "name_ar": "علبة تيرمنال وحلقات نحاس", "name_en": "Ring & Spade Terminal Kit", "spec": "Assorted", "img": "./assets/tools/elec_terminals.webp", "usage_ar": "التأسيس الكهربائي، الأرضي (Ground)، والكتاوتات.", "usage_en": "Grounding and relay wiring." },
+  { "id": "elec_ties", "cat": "auto_electrical", "name_ar": "مرابط بلاستيك (UV حراري)", "name_en": "UV Black Zip Ties", "spec": "100–300 mm", "img": "./assets/tools/elec_ties.webp", "usage_ar": "تثبيت الضفاير بعيداً عن الحرارة والأجزاء المتحركة.", "usage_en": "Securing wiring in engine bay." },
+
+  { "id": "smd_iron", "cat": "soldering_micro", "name_ar": "كاوية لحام إلكترونيات", "name_en": "Precision Soldering Iron", "spec": "60W / Temp Ctrl", "img": "./assets/tools/smd_iron.webp", "usage_ar": "لحام الأسلاك وتصليح البوردات والطبلون (الفورد).", "usage_en": "Wire tinning and PCB repair." },
+  { "id": "smd_hotair", "cat": "soldering_micro", "name_ar": "محطة هوت إير (Hot Air)", "name_en": "Hot Air Rework Station", "spec": "390°C Ready", "img": "./assets/tools/smd_hotair.webp", "usage_ar": "فك وتركيب قطع SMD وتصليح طبلون الفورد والشرنك.", "usage_en": "SMD rework and heat-shrinking." },
+  { "id": "smd_solder", "cat": "soldering_micro", "name_ar": "بكرة قصدير لحام ياباني", "name_en": "Rosin Core Solder Wire", "spec": "0.8mm", "img": "./assets/tools/smd_solder.webp", "usage_ar": "لحام الحلقات النحاسية والوصلات الكهربائية.", "usage_en": "Electrical & PCB solder joints." },
+  { "id": "smd_flux", "cat": "soldering_micro", "name_ar": "معجون فلكس لحام", "name_en": "No-Clean Soldering Flux", "spec": "Paste / Syringe", "img": "./assets/tools/smd_flux.webp", "usage_ar": "تحسين انسياب القصدير ولمعان نقطة اللحام.", "usage_en": "Clean reliable solder flow." },
+  { "id": "smd_pump", "cat": "soldering_micro", "name_ar": "شفاط قصدير (Solder Sucker)", "name_en": "Desoldering Pump", "spec": "Aluminum", "img": "./assets/tools/smd_pump.webp", "usage_ar": "تنظيف القصدير القديم من لوحة الطبلون.", "usage_en": "Removing old solder from PCBs." },
+  { "id": "smd_wick", "cat": "soldering_micro", "name_ar": "شريط سحب قصدير نحاسي", "name_en": "Desoldering Wick Braid", "spec": "2.0–2.5 mm", "img": "./assets/tools/smd_wick.webp", "usage_ar": "تنظيف المسارات الدقيقة في بوردات الإلكترونيات.", "usage_en": "Fine PCB pad cleanup." },
+  { "id": "smd_tweez", "cat": "soldering_micro", "name_ar": "ملاقيط إلكترونيات دقيقة", "name_en": "ESD Tweezers Set", "spec": "Straight/Curved", "img": "./assets/tools/smd_tweez.webp", "usage_ar": "تثبيت القطع الصغيرة وقت اللحام.", "usage_en": "Holding tiny SMD parts." },
+  { "id": "smd_kapton", "cat": "soldering_micro", "name_ar": "شريط كابتون حراري", "name_en": "Polyimide Kapton Tape", "spec": "Heat-Resistant", "img": "./assets/tools/smd_kapton.webp", "usage_ar": "حماية القطع المجاورة عند استخدام الهوت إير.", "usage_en": "Masking components during rework." },
+
+  { "id": "diag_dmm", "cat": "diagnostics", "name_ar": "ملتيميتر رقمي (Auto-Range)", "name_en": "Digital Multimeter", "spec": "AC/DC/Ω/Beep", "img": "./assets/tools/diag_dmm.webp", "usage_ar": "فحص البطارية، الدينمو، الأرضي، وهبوط الجهد.", "usage_en": "Voltage drop, battery, alternator tests." },
+  { "id": "diag_clamp", "cat": "diagnostics", "name_ar": "بنسة أمبير (Clamp Meter DC)", "name_en": "DC Clamp Meter", "spec": "AC/DC Amps", "img": "./assets/tools/diag_clamp.webp", "usage_ar": "فحص سحب السلف وتهريب البطارية بدون فصل السلك.", "usage_en": "Parasitic draw & starter current." },
+  { "id": "diag_probe", "cat": "diagnostics", "name_ar": "قلم فحص دوائر 12V LED", "name_en": "12V Logic Test Probe", "spec": "Low-Draw LED", "img": "./assets/tools/diag_probe.webp", "usage_ar": "فحص وصول الكهرباء والأرضي للفيوزات بأمان.", "usage_en": "Safe circuit power/ground check." },
+  { "id": "diag_obd_bt", "cat": "diagnostics", "name_ar": "قطعة فحص OBD2 بلوتوث", "name_en": "OBD2 Bluetooth Adapter", "spec": "Car Scanner", "img": "./assets/tools/diag_obd_bt.webp", "usage_ar": "قراءة أكواد الأعطال والبيانات الحية في الفورد.", "usage_en": "Live data and DTC reading." },
+  { "id": "diag_obd_usb", "cat": "diagnostics", "name_ar": "كيبل فحص تويوتا (Mini VCI)", "name_en": "Toyota Techstream Cable", "spec": "USB / OTG", "img": "./assets/tools/diag_obd_usb.webp", "usage_ar": "الاتصال بأنظمة تويوتا عبر Techstream.", "usage_en": "Toyota OEM diagnostic link." },
+  { "id": "diag_heat", "cat": "diagnostics", "name_ar": "ميزان حرارة ليزر (IR)", "name_en": "Infrared Thermometer", "spec": "-50 to 550°C", "img": "./assets/tools/diag_heat.webp", "usage_ar": "فحص حرارة الرديتر، البلف، والدبة، والفرامل.", "usage_en": "Radiator, thermostat, and brake temps." },
+  { "id": "diag_scope", "cat": "diagnostics", "name_ar": "منظار كاميرا فحص (USB)", "name_en": "Borescope Camera", "spec": "LED Waterproof", "img": "./assets/tools/diag_scope.webp", "usage_ar": "تتبع تهريب الزيت خلف المكينة وداخل السلندرات.", "usage_en": "Inspecting hidden leaks and cylinders." },
+
+  { "id": "safe_jack", "cat": "safety_lifting", "name_ar": "عفريتة تمساح هيدروليك", "name_en": "Hydraulic Floor Jack", "spec": "3 Ton Low-Profile", "img": "./assets/tools/safe_jack.webp", "usage_ar": "رفع الربع والفورد بأمان من نقاط الرفع المخصصة.", "usage_en": "Raising vehicles at factory jack points." },
+  { "id": "safe_stands", "cat": "safety_lifting", "name_ar": "جحوش أمان (زوج)", "name_en": "Jack Stands (Pair)", "spec": "3 Ton Minimum", "img": "./assets/tools/safe_stands.webp", "usage_ar": "إلزامي قبل أي نزول تحت السيارة للعمل.", "usage_en": "Mandatory support under raised vehicle." },
+  { "id": "safe_chocks", "cat": "safety_lifting", "name_ar": "صدّادات كفرات مطاط ثقيل", "name_en": "Rubber Wheel Chocks", "spec": "Heavy Duty Pair", "img": "./assets/tools/safe_chocks.webp", "usage_ar": "تثبيت الكفرات الملامسة للأرض قبل الرفع.", "usage_en": "Preventing vehicle roll while jacked." },
+  { "id": "safe_gloves", "cat": "safety_lifting", "name_ar": "قفازات نيتريل مقاومة للزيت", "name_en": "Nitrile Workshop Gloves", "spec": "Heavy 6-mil", "img": "./assets/tools/safe_gloves.webp", "usage_ar": "حماية اليدين من الزيوت والبنزين والوسخ.", "usage_en": "Hand protection from oil & fuel." },
+  { "id": "safe_glasses", "cat": "safety_lifting", "name_ar": "نظارات حماية شفافة", "name_en": "Safety Glasses", "spec": "Anti-Fog", "img": "./assets/tools/safe_glasses.webp", "usage_ar": "حماية العينين من الرمل والصدأ والبخاخات أسفل السيارة.", "usage_en": "Eye protection from debris and sprays." },
+  { "id": "safe_light", "cat": "safety_lifting", "name_ar": "كشاف عمل مغناطيس قابل للشحن", "name_en": "Magnetic LED Work Light", "spec": "Rechargeable", "img": "./assets/tools/safe_light.webp", "usage_ar": "إضاءة الكبوت وأسفل السيارة في العيتمانية.", "usage_en": "Hands-free underhood lighting." },
+  { "id": "safe_ext", "cat": "safety_lifting", "name_ar": "طفاية حريق ورشة (ABC)", "name_en": "ABC Fire Extinguisher", "spec": "2–4 kg Dry Powder", "img": "./assets/tools/safe_ext.webp", "usage_ar": "أمان أساسي عند التعامل مع الوقود واللحام.", "usage_en": "Safety for fuel and electrical work." },
+
+  { "id": "trim_pry", "cat": "trim_clips", "name_ar": "طقم عصي فك الديكور البلاستيك", "name_en": "Trim Removal Tool Set", "spec": "Nylon Non-Marring", "img": "./assets/tools/trim_pry.webp", "usage_ar": "فك ديكور الطبلون والأبواب بدون تجريح أو كسر.", "usage_en": "Safe removal of interior trim." },
+  { "id": "trim_clip", "cat": "trim_clips", "name_ar": "زرادية فك الكلبسات", "name_en": "Clip Removal Pliers", "spec": "Spring Loaded", "img": "./assets/tools/trim_clip.webp", "usage_ar": "إخراج كلبسات البطانات والرفارف بدون كسرها.", "usage_en": "Popping fender liner & panel clips." },
+  { "id": "trim_mag", "cat": "trim_clips", "name_ar": "طبق مغناطيس للمسامير", "name_en": "Magnetic Parts Tray", "spec": "Stainless Steel", "img": "./assets/tools/trim_mag.webp", "usage_ar": "حفظ المسامير والصواميل وقت الفك والتركيب.", "usage_en": "Keeping bolts from getting lost." },
+  { "id": "trim_grab", "cat": "trim_clips", "name_ar": "لاقط مغناطيس تلسكوبي", "name_en": "Telescopic Magnetic Pickup", "spec": "Extendable", "img": "./assets/tools/trim_grab.webp", "usage_ar": "إخراج أي مسمار أو حبة سقطت داخل الحوض.", "usage_en": "Retrieving dropped fasteners." },
+
+  { "id": "pwr_impact", "cat": "power_tools", "name_ar": "إمباكت كفرات (مفك صدمات)", "name_en": "Cordless Impact Wrench", "spec": "1/2\" Dr · 18V/20V", "img": "./assets/tools/pwr_impact.webp", "usage_ar": "سرعة فك صواميل الكفرات ومسامير الشاصي.", "usage_en": "Fast lug nut and bolt removal." },
+  { "id": "pwr_drill", "cat": "power_tools", "name_ar": "دريل لاسلكي (مع ريش حديد)", "name_en": "Cordless Drill / Driver", "spec": "18V/20V", "img": "./assets/tools/pwr_drill.webp", "usage_ar": "تجهيز الورشة والتثبيت البسيط للكتاوتات والقواعد.", "usage_en": "Mounting brackets and general shop use." },
+  { "id": "pwr_blow", "cat": "power_tools", "name_ar": "منفاخ هواء كهربائي (بلاور)", "name_en": "Electric Air Blower", "spec": "Dust Cleaning", "img": "./assets/tools/pwr_blow.webp", "usage_ar": "تنظيف الغبار من فلتر الهواء والرديتر والكبوت.", "usage_en": "Blowing out dust and sand." },
+  { "id": "pwr_heat", "cat": "power_tools", "name_ar": "مسدس حرارة (Heat Gun)", "name_en": "Workshop Heat Gun", "spec": "Dual Temp", "img": "./assets/tools/pwr_heat.webp", "usage_ar": "تقفيل الشرنك الحراري وفك الاستيكرات القديمة.", "usage_en": "Shrinking heavy tubing and decals." },
+
+  { "id": "cons_towels", "cat": "consumables", "name_ar": "رول مناديل ورشة زرقاء", "name_en": "Blue Shop Towels", "spec": "Lint-Free Roll", "img": "./assets/tools/cons_towels.webp", "usage_ar": "تنظيف الثروتل والزيت والأسطح بدون ترك وبر.", "usage_en": "Wiping oil and throttle bodies." },
+  { "id": "cons_brake", "cat": "consumables", "name_ar": "بخاخ منظف فرامل وكربريتر", "name_en": "Brake & Parts Cleaner", "spec": "Fast-Dry Spray", "img": "./assets/tools/cons_brake.webp", "usage_ar": "تنظيف الهوبات وتجفيف آثار تهريب الزيت للتشخيص.", "usage_en": "Degreasing brakes & leak tracing." },
+  { "id": "cons_contact", "cat": "consumables", "name_ar": "بخاخ منظف إلكترونيات (Contact)", "name_en": "Electrical Contact Cleaner", "spec": "Quick-Dry Safe", "img": "./assets/tools/cons_contact.webp", "usage_ar": "تنظيف أفياش الحساسات وعلب الفيوزات بأمان.", "usage_en": "Cleaning connectors & sensors." },
+  { "id": "cons_pen", "cat": "consumables", "name_ar": "بخاخ فك الصدأ (WD-40)", "name_en": "Penetrating Oil Spray", "spec": "Rust Release", "img": "./assets/tools/cons_pen.webp", "usage_ar": "تليين المسامير الصدئة قبل الفك.", "usage_en": "Loosening rusty fasteners." },
+  { "id": "cons_lock", "cat": "consumables", "name_ar": "مثبت مسامير أزرق (Threadlocker)", "name_en": "Medium Threadlocker Blue", "spec": "242 / 243", "img": "./assets/tools/cons_lock.webp", "usage_ar": "منع ارتخاء مسامير الكليبر والمحرك مع الاهتزاز.", "usage_en": "Securing brake & engine bolts." },
+  { "id": "cons_dielec", "cat": "consumables", "name_ar": "شحم عازل كهربائي (Dielectric)", "name_en": "Dielectric Silicone Grease", "spec": "Tube", "img": "./assets/tools/cons_dielec.webp", "usage_ar": "حماية أفياش الكويلات والبواجي من الرطوبة والحرارة.", "usage_en": "Protecting coil boots & plugs." },
+
+  { "id": "spec_spark", "cat": "vehicle_specialty", "name_ar": "حبة بواجي مغناطيس 5/8", "name_en": "5/8\" Spark Plug Socket", "spec": "16mm Magnetic", "img": "./assets/tools/spec_spark.webp", "usage_ar": "تغيير بواجي الربع (1FZ-FE) والفورد (4.6L V8).", "usage_en": "Spark plugs for both LC70 and Crown Vic." },
+  { "id": "spec_filter", "cat": "vehicle_specialty", "name_ar": "مفتاح فك سيفون (فلتر زيت)", "name_en": "Oil Filter Wrench", "spec": "Strap / Cap Type", "img": "./assets/tools/spec_filter.webp", "usage_ar": "فك سيفون تويوتا وفورد عند تغييره.", "usage_en": "Removing stuck oil filters." },
+  { "id": "spec_pan", "cat": "vehicle_specialty", "name_ar": "طشت تفريغ زيت (10–15 لتر)", "name_en": "Oil Drain Pan", "spec": "15L w/ Spout", "img": "./assets/tools/spec_pan.webp", "usage_ar": "تجميع زيت المكينة والقير والرديتر بدون تسريب.", "usage_en": "Clean oil and coolant draining." },
+  { "id": "spec_funnel", "cat": "vehicle_specialty", "name_ar": "طقم قمع تعبئة (مع لي)", "name_en": "Automotive Funnel Set", "spec": "Multi-Size", "img": "./assets/tools/spec_funnel.webp", "usage_ar": "تعبئة زيت المكينة والقير والرديتر بدقة.", "usage_en": "Mess-free fluid filling." },
+  { "id": "spec_pump", "cat": "vehicle_specialty", "name_ar": "طرمبة يدوية لتعبئة زيت الدفرنس", "name_en": "Fluid Transfer Pump", "spec": "Diff/Gear Oil", "img": "./assets/tools/spec_pump.webp", "usage_ar": "ضرورية لتعبئة زيت الدفرنس والدبل في الربع.", "usage_en": "Refilling LC70 diffs and transfer case." },
+  { "id": "spec_tire", "cat": "vehicle_specialty", "name_ar": "مقياس ضغط هواء كفرات رقمي", "name_en": "Digital Tire Gauge", "spec": "0–100 PSI", "img": "./assets/tools/spec_tire.webp", "usage_ar": "ضبط كفرات الفورد (35 PSI) وكفرات الربع بالبر.", "usage_en": "Exact tire pressure checks." },
+  { "id": "spec_feeler", "cat": "vehicle_specialty", "name_ar": "فيلر قيج (ضبط خلوص البواجي)", "name_en": "Feeler Gauge / Plug Gap", "spec": "Metric / Inch", "img": "./assets/tools/spec_feeler.webp", "usage_ar": "التأكد من خلوص شرارة البواجي قبل التركيب.", "usage_en": "Verifying spark plug gap." },
+  { "id": "spec_bleed", "cat": "vehicle_specialty", "name_ar": "علبة تنسيم فرامل أحادية", "name_en": "One-Man Brake Bleeder", "spec": "Clear Hose + Bottle", "img": "./assets/tools/spec_bleed.webp", "usage_ar": "تنسيم وتبديل زيت الفرامل بنفسك بدون مساعد.", "usage_en": "Solo brake fluid bleeding." },
+  { "id": "spec_caliper", "cat": "vehicle_specialty", "name_ar": "أداة إرجاع بستم الكليبر", "name_en": "Brake Caliper Spreader", "spec": "Single/Dual Piston", "img": "./assets/tools/spec_caliper.webp", "usage_ar": "إرجاع بستم الفرامل عند تركيب فحمات جديدة.", "usage_en": "Compressing brake caliper pistons." }
 ]
