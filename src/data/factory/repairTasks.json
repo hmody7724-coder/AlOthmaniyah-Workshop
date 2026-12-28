@@ -1,0 +1,190 @@
+[
+  {
+    "id": "cv-throttle-clean",
+    "vehicle_id": "crown_vic_2007",
+    "title_ar": "فك وتنظيف وتركيب بوابة الثروتل (تجريبي)",
+    "title_en": "Throttle Body Removal & Assembly (Demo)",
+    "torque_note_ar": "قيمة العزم (Torque): غير مدخلة — تُضاف بعد التحقق من كتيب Ford 2007 Workshop Manual.",
+    "torque_note_en": "Torque spec pending — enter exact value from 2007 Ford Workshop Manual.",
+    "disassembly": [
+      {
+        "step": 1,
+        "title_ar": "فصل أصبع البطارية السالب",
+        "title_en": "Disconnect Negative Battery Terminal",
+        "detail_ar": "استخدم مفتاح/حبة مناسب وأبعد السلك السالب عن القطب.",
+        "detail_en": "Remove negative clamp and isolate away from post.",
+        "focus": {
+          "x": 140,
+          "y": 180,
+          "z": 1.8
+        },
+        "toolIds": [
+          "sock_10mm",
+          "ratchet_38"
+        ]
+      },
+      {
+        "step": 2,
+        "title_ar": "فك أفياز الحساسات وخرطوم الهواء",
+        "title_en": "Unplug Sensors & Air Intake Duct",
+        "detail_ar": "افصل فيشة TPS بحذر وارخِ قفيز خرطوم الهواء.",
+        "detail_en": "Carefully unclip connectors and loosen air intake clamp.",
+        "focus": {
+          "x": 360,
+          "y": 150,
+          "z": 1.9
+        },
+        "toolIds": [
+          "flat_screwdriver"
+        ]
+      },
+      {
+        "step": 3,
+        "title_ar": "فك مسامير تثبيت الثروتل الأربعة",
+        "title_en": "Remove 4 Throttle Body Bolts",
+        "detail_ar": "فك بالتساوي مع حفظ المسامير ومراقبة حالة الوجه (Gasket).",
+        "detail_en": "Unbolt evenly and inspect gasket surface.",
+        "focus": {
+          "x": 540,
+          "y": 210,
+          "z": 2.1
+        },
+        "toolIds": [
+          "sock_8mm",
+          "sock_10mm",
+          "ext_38"
+        ]
+      }
+    ],
+    "assembly": [
+      {
+        "stage": "المرحلة 1",
+        "step": 1,
+        "title_ar": "تنظيف السطح ووضع الوجه الجديد (Gasket)",
+        "title_en": "Clean Mating Surface & Seat Gasket",
+        "detail_ar": "تأكد من خلو السطح من بقايا الكربون أو التزييت.",
+        "detail_en": "Ensure clean dry flange with no old gasket residue.",
+        "focus": {
+          "x": 540,
+          "y": 210,
+          "z": 2.0
+        },
+        "toolIds": [
+          "clean_rag"
+        ]
+      },
+      {
+        "stage": "المرحلة 2",
+        "step": 2,
+        "title_ar": "شد المسامير بشكل متصالب (Cross Pattern)",
+        "title_en": "Tighten Bolts in Cross Pattern",
+        "detail_ar": "أدخِل العزم الفعلي من كتيب الوكالة قبل الشد النهائي بمفتاح العزم.",
+        "detail_en": "Verify OEM torque spec from workshop manual before final torque.",
+        "focus": {
+          "x": 540,
+          "y": 210,
+          "z": 2.1
+        },
+        "toolIds": [
+          "torque_wrench",
+          "sock_8mm"
+        ]
+      },
+      {
+        "stage": "المرحلة 3",
+        "step": 3,
+        "title_ar": "إعادة تركيب الخرطوم والأفياز والسالب",
+        "title_en": "Reinstall Duct, Connectors & Negative Post",
+        "detail_ar": "تأكد من نقرة قفل كل فيشة ثم اختبر ثبات الآيدل.",
+        "detail_en": "Confirm audible click on plugs, reconnect negative, verify idle.",
+        "focus": {
+          "x": 140,
+          "y": 180,
+          "z": 1.6
+        },
+        "toolIds": [
+          "flat_screwdriver",
+          "sock_10mm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc-aux-relay",
+    "vehicle_id": "lc70_2006",
+    "title_ar": "تمديد كتاوت إضافي 4/5 طرف (كشافات/راديو)",
+    "title_en": "Auxiliary 4/5-Pin Relay Harness Guide",
+    "torque_note_ar": "قاعدة سلامة كهربائية: ضع فيوزاً رئيسياً قريباً من البطارية، واختر مقاس سلك يناسب الأمبير وطول المسار، والحم التيرمنالات بالصدير مع عزل شرنك حراري.",
+    "torque_note_en": "Electrical safety: inline fuse near battery+, wire gauge matched to load/length, tin-soldered ring lugs with heat-shrink.",
+    "disassembly": [
+      {
+        "step": 1,
+        "title_ar": "فصل السالب وقياس مسار السلك",
+        "title_en": "Disconnect Battery- & Route Length",
+        "detail_ar": "قس طول الكيبل من البطارية لموقع الكتاوت مع احتياط انحناءات داخل جرجور حماية.",
+        "detail_en": "Measure cable run inside split loom with slack away from exhaust.",
+        "focus": {
+          "x": 140,
+          "y": 180,
+          "z": 1.7
+        },
+        "toolIds": [
+          "sock_10mm",
+          "multimeter"
+        ]
+      },
+      {
+        "step": 2,
+        "title_ar": "تثبيت قاعدة الكتاوت والفيوز",
+        "title_en": "Mount Relay Base & Inline Fuse Holder",
+        "detail_ar": "بعيداً عن مصادر الحرارة العالية ورش الماء المباشر.",
+        "detail_en": "Keep away from exhaust heat and direct splash zones.",
+        "focus": {
+          "x": 380,
+          "y": 210,
+          "z": 1.9
+        },
+        "toolIds": [
+          "crimper",
+          "heat_shrink"
+        ]
+      }
+    ],
+    "assembly": [
+      {
+        "stage": "المرحلة 1",
+        "step": 1,
+        "title_ar": "كبس ولحام تيرمنالات الحلقات + شرنك حراري",
+        "title_en": "Crimp, Solder & Heat-Shrink Lugs",
+        "detail_ar": "تأكد من عدم وجود شعيرات مكشوفة وتطابق العزل الحراري.",
+        "detail_en": "Check tight mechanical crimp, solder flow, sealed heat-shrink.",
+        "focus": {
+          "x": 380,
+          "y": 210,
+          "z": 2.1
+        },
+        "toolIds": [
+          "soldering_iron",
+          "crimper",
+          "heat_shrink"
+        ]
+      },
+      {
+        "stage": "المرحلة 2",
+        "step": 2,
+        "title_ar": "فحص الاستمرارية وقراءة الجهد بالملتميتر",
+        "title_en": "Continuity & Load Voltage Check",
+        "detail_ar": "اختبر الأطراف 30 و87 والأرضي 85 قبل وضع الفيوز النهائي.",
+        "detail_en": "Verify pins 30/85/86/87 with DMM before final load test.",
+        "focus": {
+          "x": 540,
+          "y": 180,
+          "z": 2.0
+        },
+        "toolIds": [
+          "multimeter"
+        ]
+      }
+    ]
+  }
+]

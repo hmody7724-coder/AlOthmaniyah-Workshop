@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ratchet_38",
+    "cat": "sockets",
+    "name_ar": "يد ربط (راتشت) 3/8 إنش",
+    "name_en": "3/8\" Ratchet Wrench",
+    "spec": "72T / Reversible",
+    "icon": "ratchet"
+  },
+  {
+    "id": "sock_8mm",
+    "cat": "sockets",
+    "name_ar": "حبة 8 مم (عميقة وعادية)",
+    "name_en": "8mm Socket (Std/Deep)",
+    "spec": "6-Point Cr-V",
+    "icon": "socket"
+  },
+  {
+    "id": "sock_10mm",
+    "cat": "sockets",
+    "name_ar": "حبة 10 مم (الأكثر استخداماً)",
+    "name_en": "10mm Socket (Std/Deep)",
+    "spec": "6-Point Cr-V",
+    "icon": "socket"
+  },
+  {
+    "id": "sock_12mm",
+    "cat": "sockets",
+    "name_ar": "حبة 12 مم (تويوتا أساسي)",
+    "name_en": "12mm Socket (Toyota Core)",
+    "spec": "6-Point Cr-V",
+    "icon": "socket"
+  },
+  {
+    "id": "sock_14mm",
+    "cat": "sockets",
+    "name_ar": "حبة 14 مم (دفرنس/شاصي)",
+    "name_en": "14mm Socket",
+    "spec": "6-Point Cr-V",
+    "icon": "socket"
+  },
+  {
+    "id": "ext_38",
+    "cat": "sockets",
+    "name_ar": "توصيلة حبات 3/8 (قصيرة وطويلة)",
+    "name_en": "3/8\" Extension Bars",
+    "spec": "3\" / 6\" / 10\"",
+    "icon": "ext"
+  },
+  {
+    "id": "torque_wrench",
+    "cat": "sockets",
+    "name_ar": "مفتاح عزم (Torque Wrench)",
+    "name_en": "Torque Wrench (3/8\" or 1/2\")",
+    "spec": "Nm / ft-lb",
+    "icon": "torque"
+  },
+  {
+    "id": "flat_screwdriver",
+    "cat": "hand",
+    "name_ar": "طقم مفكات (عادة + مربع)",
+    "name_en": "Screwdriver Set (Flat/Phillips)",
+    "spec": "Magnetic Tip",
+    "icon": "driver"
+  },
+  {
+    "id": "clean_rag",
+    "cat": "hand",
+    "name_ar": "مناديل / خرق ورشة + بخاخ منظف",
+    "name_en": "Shop Rags & Cleaner",
+    "spec": "Lint-free",
+    "icon": "rag"
+  },
+  {
+    "id": "multimeter",
+    "cat": "electrical",
+    "name_ar": "ملتميتر رقمي (Digital Multimeter)",
+    "name_en": "Digital Multimeter (DC V/Ω/A)",
+    "spec": "Auto-Range",
+    "icon": "meter"
+  },
+  {
+    "id": "soldering_iron",
+    "cat": "electrical",
+    "name_ar": "كاوية لحام + قصدير + فلكس",
+    "name_en": "Soldering Iron + Solder/Flux",
+    "spec": "Electronics/Wiring",
+    "icon": "iron"
+  },
+  {
+    "id": "crimper",
+    "cat": "electrical",
+    "name_ar": "زرادية كبس تيرمنال وتعرية أسلاك",
+    "name_en": "Wire Stripper & Ratchet Crimper",
+    "spec": "AWG 22–10",
+    "icon": "crimp"
+  },
+  {
+    "id": "heat_shrink",
+    "cat": "electrical",
+    "name_ar": "شرنك حراري + جرجور حماية",
+    "name_en": "Heat-Shrink Tubing & Split Loom",
+    "spec": "3:1 Adhesive",
+    "icon": "loom"
+  },
+  {
+    "id": "obd2_bt",
+    "cat": "diagnostic",
+    "name_ar": "قطعة فحص OBD2 بلوتوث / سلكي (OTG)",
+    "name_en": "OBD2 Adapter (BT / USB-OTG)",
+    "spec": "Car Scanner / Techstream",
+    "icon": "obd"
+  },
+  {
+    "id": "test_light",
+    "cat": "diagnostic",
+    "name_ar": "لمبة فحص 12V / Logic Probe",
+    "name_en": "12V Test Light / Circuit Probe",
+    "spec": "Low-draw LED",
+    "icon": "probe"
+  },
+  {
+    "id": "jack_stands",
+    "cat": "safety",
+    "name_ar": "جحوش أمان (Jack Stands) ×2",
+    "name_en": "Jack Stands (Pair)",
+    "spec": "3-Ton Minimum",
+    "icon": "stand"
+  },
+  {
+    "id": "wheel_chocks",
+    "cat": "safety",
+    "name_ar": "صدّادات كفرات (Wheel Chocks)",
+    "name_en": "Wheel Chocks",
+    "spec": "Heavy Rubber",
+    "icon": "chock"
+  }
+]

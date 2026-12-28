@@ -1,0 +1,260 @@
+[
+  {
+    "id": "cv-fuel-filter",
+    "vehicle_id": "crown_vic_2007",
+    "zone": "chassis",
+    "hotspot": {
+      "x": 58,
+      "y": 72
+    },
+    "name_ar": "صفاية البنزين",
+    "name_en": "Fuel Filter",
+    "keywords": [
+      "صفاية",
+      "فلتر بنزين",
+      "بنزين",
+      "تقطيع",
+      "fuel filter",
+      "frame rail"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "أسفل الشاصي جهة السائق — داخل المجرى القريب من باب السائق الخلفي (تأكّد من كتيب 2007 قبل الشراء).",
+    "location_en": "Mounted on driver-side frame rail under the vehicle (verify in 2007 Ford manual before ordering).",
+    "locked": true,
+    "notes_ar": "بيانات تجريبية تمهيدية — أضف رقم Motorcraft / Ford OEM من الفاتورة أو الكتالوج."
+  },
+  {
+    "id": "cv-throttle-body",
+    "vehicle_id": "crown_vic_2007",
+    "zone": "engine",
+    "hotspot": {
+      "x": 22,
+      "y": 48
+    },
+    "name_ar": "بوابة الثروتل (خانق الهواء)",
+    "name_en": "Throttle Body Assembly",
+    "keywords": [
+      "ثروتل",
+      "دعسة",
+      "تنظيف",
+      "آيدل",
+      "throttle",
+      "tps",
+      "idle"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "أعلى ثلاجة المكينة — خلف فلتر الهواء مباشرة.",
+    "location_en": "Top front of intake plenum behind air cleaner duct.",
+    "locked": true,
+    "notes_ar": "افصل السالب قبل التنظيف إن تطلب إعادة ضبط — راجع إجراء المصنع الخاص بموديل 2007."
+  },
+  {
+    "id": "cv-battery-box",
+    "vehicle_id": "crown_vic_2007",
+    "zone": "electrical",
+    "hotspot": {
+      "x": 14,
+      "y": 54
+    },
+    "name_ar": "علبة الفيوزات الأمامية (BJB)",
+    "name_en": "Battery Junction Box (BJB)",
+    "keywords": [
+      "فيوزات",
+      "كتاوت",
+      "كهرباء",
+      "bjb",
+      "fuse",
+      "relay"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "حجرة المحرك — بجانب البطارية، وتغذي الدوائر الرئيسية والمراوح والكومبريسر.",
+    "location_en": "Engine bay beside battery; houses high-current fuses and relays.",
+    "locked": true,
+    "notes_ar": "طابق أرقام الفيوزات والكتاوتات مع غطاء العلبة ومخطط Ford EVTM 2007."
+  },
+  {
+    "id": "cv-tail-lamp",
+    "vehicle_id": "crown_vic_2007",
+    "zone": "body",
+    "hotspot": {
+      "x": 71,
+      "y": 54
+    },
+    "name_ar": "إسطب خلفي يسار",
+    "name_en": "Rear Left Tail Lamp Assembly",
+    "keywords": [
+      "اسطب",
+      "إسطب",
+      "نور خلفي",
+      "لمبة",
+      "فرامل",
+      "tail light",
+      "lamp"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "الركن الخلفي الأيسر للشنطة — تُثبت بصواميل من داخل بطانة الشنطة.",
+    "location_en": "Rear left quarter panel; nuts accessible behind trunk liner.",
+    "locked": true,
+    "notes_ar": "تحقق من مقاس الفيشة وحالة الجلدة المانعة للغبار والماء."
+  },
+  {
+    "id": "cv-alt",
+    "vehicle_id": "crown_vic_2007",
+    "zone": "engine",
+    "hotspot": {
+      "x": 28,
+      "y": 58
+    },
+    "name_ar": "الدينمو (مولد الشحن)",
+    "name_en": "Alternator",
+    "keywords": [
+      "دينمو",
+      "شحن",
+      "بطارية",
+      "فولت",
+      "alternator",
+      "charging"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "مقدمة المكينة أعلى — يُدار بسير المكينة الرئيسي (Serpentine).",
+    "location_en": "Top front of engine driven by serpentine belt.",
+    "locked": true,
+    "notes_ar": "افحص هبوط الجهد على الكيبل السالب وسلك الشحن الرئيسي عند التحميل."
+  },
+  {
+    "id": "lc-fuse-box",
+    "vehicle_id": "lc70_2006",
+    "zone": "electrical",
+    "hotspot": {
+      "x": 20,
+      "y": 46
+    },
+    "name_ar": "علبة فيوزات الكبوت (Relay/Fuse Box)",
+    "name_en": "Engine Bay Relay & Fuse Box",
+    "keywords": [
+      "فيوزات",
+      "كتاوت",
+      "كهرباء",
+      "كبوت",
+      "fuse",
+      "relay",
+      "lc70"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "حجرة المحرك — جهة السائق/المرافق حسب تجهيز الخليجي؛ راجع الغطاء الفعلي للسيارة.",
+    "location_en": "Engine bay fender wall — confirm exact layout against the box cover.",
+    "locked": true,
+    "notes_ar": "تحقق من خطوط التغذية الإضافية (راديو Yaesu / إضاءة) وعزلها بفيوز مناسب للحمل."
+  },
+  {
+    "id": "lc-throttle-1fz",
+    "vehicle_id": "lc70_2006",
+    "zone": "engine",
+    "hotspot": {
+      "x": 28,
+      "y": 41
+    },
+    "name_ar": "ثروتل / حساسات 1FZ-FE",
+    "name_en": "1FZ-FE Throttle Body & Sensors",
+    "keywords": [
+      "ثروتل",
+      "1fz",
+      "بخاخ",
+      "هواء",
+      "تنظيف",
+      "throttle",
+      "tps",
+      "iac"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "على مجمع السحب فوق غطاء البلوف في محرك 1FZ-FE.",
+    "location_en": "Intake manifold assembly on the 4.5L 1FZ-FE inline-6.",
+    "locked": true,
+    "notes_ar": "أضف أرقام الجوانات الأصلية من كتالوج تويوتا (Partsouq/ToyoDIY) بعد تأكيد رقم الشاصي."
+  },
+  {
+    "id": "lc-front-hub",
+    "vehicle_id": "lc70_2006",
+    "zone": "chassis",
+    "hotspot": {
+      "x": 23,
+      "y": 69
+    },
+    "name_ar": "فلنجة وهوب أمامي / دفرنس",
+    "name_en": "Front Hub & Solid Axle Assembly",
+    "keywords": [
+      "فلنجة",
+      "رمان",
+      "هوب",
+      "دفرنس",
+      "دبل",
+      "عكس",
+      "hub",
+      "axle",
+      "bearing"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "المحور الأمامي الصلب (Solid Front Axle) — الفلنجات والمسامير الخارجية.",
+    "location_en": "Solid front axle hub/knuckle assembly.",
+    "locked": true,
+    "notes_ar": "لا تعتمد قيمة عزم بدون الرجوع لكتيب Toyota 70 Series Repair Manual الخاص بـ FZJ71."
+  },
+  {
+    "id": "lc-rear-lamp",
+    "vehicle_id": "lc70_2006",
+    "zone": "body",
+    "hotspot": {
+      "x": 88,
+      "y": 54
+    },
+    "name_ar": "إسطب خلفي + فيشة ضفيرة",
+    "name_en": "Rear Tail Lamp & Harness",
+    "keywords": [
+      "اسطب",
+      "إسطب",
+      "ضفيرة",
+      "خلفي",
+      "فرامل",
+      "اشارة",
+      "tail lamp"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "الزاوية الخلفية فوق الصدام الأسود.",
+    "location_en": "Rear corner panel above rear step bumper.",
+    "locked": true,
+    "notes_ar": "تأكد من نقاط الأرضي (Ground) ومقاومة التآكل مع الغبار والرطوبة."
+  },
+  {
+    "id": "lc-side-step",
+    "vehicle_id": "lc70_2006",
+    "zone": "body",
+    "hotspot": {
+      "x": 49,
+      "y": 66
+    },
+    "name_ar": "دعاسة جانبية / عتبة ألمنيوم",
+    "name_en": "Side Step Running Board",
+    "keywords": [
+      "دعاسة",
+      "عتبة",
+      "ربلة",
+      "side step",
+      "running board"
+    ],
+    "oem_number": "PENDING_EPC",
+    "spec_status": "sample",
+    "location_ar": "أسفل البابين على امتداد الشاصي مع قواعد التثبيت السفلية.",
+    "location_en": "Lower rocker mounting brackets along both sides.",
+    "locked": true,
+    "notes_ar": "أضف رقم القطعة الرسمي أو البدائل التجارية بعد القياس."
+  }
+]

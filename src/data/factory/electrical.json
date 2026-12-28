@@ -1,0 +1,257 @@
+[
+  {
+    "id": "cv-elec-demo",
+    "vehicle_id": "crown_vic_2007",
+    "title_ar": "مخطط علبة فيوزات ودائرة نموذجية (الفكتوريا 2007)",
+    "title_en": "Sample Fuse Box & Circuit Trace (Crown Vic 2007)",
+    "disclaimer_ar": "⚠️ مثال تفاعلي تجريبي لاختبار المخطط والتظليل والملتميتر — طابِق كل رقم فيوز ولون سلك مع غطاء العلبة وكتيب Ford EVTM 2007 قبل أي قص أو توصيل.",
+    "disclaimer_en": "⚠️ Interactive sample layout — verify every fuse slot, amp rating, and wire color against the physical cover and 2007 Ford EVTM before cutting or wiring.",
+    "fuses": [
+      {
+        "slot": "DEMO-F1",
+        "name_ar": "مروحة تبريد (نموذج)",
+        "name_en": "Cooling Fan (Sample)",
+        "amps": "VERIFY",
+        "circuitId": "c_fan"
+      },
+      {
+        "slot": "DEMO-F2",
+        "name_ar": "طرمبة بنزين (نموذج)",
+        "name_en": "Fuel Pump (Sample)",
+        "amps": "VERIFY",
+        "circuitId": "c_fuel"
+      },
+      {
+        "slot": "DEMO-R1",
+        "name_ar": "كتاوت إنارة أمامية (نموذج)",
+        "name_en": "Headlight Relay (Sample)",
+        "amps": "VERIFY",
+        "circuitId": "c_head"
+      },
+      {
+        "slot": "DEMO-F3",
+        "name_ar": "مخرج 12V / ولاعة (نموذج)",
+        "name_en": "12V Power Point (Sample)",
+        "amps": "VERIFY",
+        "circuitId": "c_pwr"
+      }
+    ],
+    "circuits": [
+      {
+        "id": "c_fan",
+        "name_ar": "مسار تغذية المروحة (تجريبي)",
+        "name_en": "Cooling Fan Feed Path (Demo)",
+        "expected_v_ar": "متوقع 12.6V (إطفاء) / ~13.8–14.4V (تشغيل)",
+        "expected_v_en": "Expected ~12.6V key-off / ~13.8–14.4V running",
+        "path": "M 80 120 H 250 V 185 H 430 V 140 H 610",
+        "color": "#38BDF8",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "B+ Battery"
+          },
+          {
+            "x": 250,
+            "y": 185,
+            "label": "Fuse / Relay"
+          },
+          {
+            "x": 610,
+            "y": 140,
+            "label": "Fan Module"
+          }
+        ]
+      },
+      {
+        "id": "c_fuel",
+        "name_ar": "مسار تغذية طرمبة البنزين (تجريبي)",
+        "name_en": "Fuel Pump Supply Path (Demo)",
+        "expected_v_ar": "نبضة أولية عند فتح السويتش (Prime) ثم استمرار عند دوران المحرك",
+        "expected_v_en": "Brief prime pulse on key-ON, continuous while cranking/running",
+        "path": "M 80 120 H 200 V 280 H 460 V 240 H 640",
+        "color": "#F59E0B",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "B+ Feed"
+          },
+          {
+            "x": 200,
+            "y": 280,
+            "label": "Relay / IFS"
+          },
+          {
+            "x": 640,
+            "y": 240,
+            "label": "Pump Motor"
+          }
+        ]
+      },
+      {
+        "id": "c_head",
+        "name_ar": "مسار كتاوت الإنارة الأمامية (تجريبي)",
+        "name_en": "Headlamp Relay Path (Demo)",
+        "expected_v_ar": "12V+ على الطرف 30 دائم، وإشارة تشغيل ملف الكتاوت على 85/86",
+        "expected_v_en": "Constant B+ at Pin 30, switched coil trigger at 85/86",
+        "path": "M 80 120 H 320 V 80 H 540 V 80 H 680",
+        "color": "#10B981",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "B+ Feed"
+          },
+          {
+            "x": 320,
+            "y": 80,
+            "label": "Relay 30→87"
+          },
+          {
+            "x": 680,
+            "y": 80,
+            "label": "Headlamps"
+          }
+        ]
+      },
+      {
+        "id": "c_pwr",
+        "name_ar": "مسار مخرج 12V المقصورة (تجريبي)",
+        "name_en": "Cabin 12V Outlet Path (Demo)",
+        "expected_v_ar": "تحقق من الاستمرارية للفيوز ثم هبوط الجهد على الأرضي (<0.2V)",
+        "expected_v_en": "Check fuse continuity and ground voltage drop (<0.2V)",
+        "path": "M 80 120 H 160 V 350 H 520 V 350 H 670",
+        "color": "#A78BFA",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "BJB"
+          },
+          {
+            "x": 160,
+            "y": 350,
+            "label": "Cabin Fuse"
+          },
+          {
+            "x": 670,
+            "y": 350,
+            "label": "12V Socket"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc-elec-demo",
+    "vehicle_id": "lc70_2006",
+    "title_ar": "مخطط كهرباء وإضافات الربع (FZJ71 2006 — تجريبي)",
+    "title_en": "Sample Electrical & Aux Mod Grid (LC70 FZJ71 2006)",
+    "disclaimer_ar": "⚠️ مثال تفاعلي تجريبي — طابِق كل فيوز وسلك مع غطاء العلبة ومخطط Toyota EWD الخاص بـ FZJ71. استخدم طبقة (تعديلاتي الخاصة) لرسم تمديدات الراديو والكشافات بالضبط.",
+    "disclaimer_en": "⚠️ Interactive sample — verify against the physical fuse cover and Toyota FZJ71 EWD. Use the Custom Mods overlay to document your own radio/aux-light relays.",
+    "fuses": [
+      {
+        "slot": "DEMO-MAIN",
+        "name_ar": "تغذية إضافية مباشرة (بطارية)",
+        "name_en": "Aux Direct Battery Feed",
+        "amps": "VERIFY",
+        "circuitId": "lc_aux"
+      },
+      {
+        "slot": "DEMO-IG",
+        "name_ar": "إشارة سويتش ACC/IG",
+        "name_en": "ACC/IG Trigger Feed",
+        "amps": "VERIFY",
+        "circuitId": "lc_ig"
+      },
+      {
+        "slot": "DEMO-LIGHT",
+        "name_ar": "كشافات خارجية (عبر كتاوت)",
+        "name_en": "Aux Lamps (via Relay)",
+        "amps": "VERIFY",
+        "circuitId": "lc_light"
+      }
+    ],
+    "circuits": [
+      {
+        "id": "lc_aux",
+        "name_ar": "مسار تغذية الأجهزة المباشرة من البطارية",
+        "name_en": "Direct Battery Aux Feed Path",
+        "expected_v_ar": "فيوز رئيسي قريب من البطارية (<30 سم) مع كيبل مناسب للأمبير",
+        "expected_v_en": "Inline main fuse within ~30cm of battery positive post",
+        "path": "M 80 120 H 240 V 140 H 480 V 140 H 660",
+        "color": "#F59E0B",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "Battery +"
+          },
+          {
+            "x": 240,
+            "y": 140,
+            "label": "Main Fuse"
+          },
+          {
+            "x": 660,
+            "y": 140,
+            "label": "Radio / Box"
+          }
+        ]
+      },
+      {
+        "id": "lc_ig",
+        "name_ar": "مسار إشارة التشغيل (ACC / IGN)",
+        "name_en": "Ignition / ACC Trigger Path",
+        "expected_v_ar": "0V عند إطفاء السويتش / ~12.6V عند ACC أو ON",
+        "expected_v_en": "0V key-off / ~12.6V at ACC or ON",
+        "path": "M 80 120 H 190 V 250 H 450 V 250 H 620",
+        "color": "#38BDF8",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "IGN Bus"
+          },
+          {
+            "x": 190,
+            "y": 250,
+            "label": "Tap Fuse"
+          },
+          {
+            "x": 620,
+            "y": 250,
+            "label": "Relay Pin 86"
+          }
+        ]
+      },
+      {
+        "id": "lc_light",
+        "name_ar": "مسار كشافات عبر كتاوت + سويتش داخلي",
+        "name_en": "Aux Lights via Relay & Dash Switch",
+        "expected_v_ar": "تأكد من عدم تمرير حمل الكشافات مباشرة عبر مفتاح الطبلون",
+        "expected_v_en": "Never run high-amp lamps directly through dash switch",
+        "path": "M 80 120 H 270 V 340 H 500 V 340 H 680",
+        "color": "#10B981",
+        "nodes": [
+          {
+            "x": 80,
+            "y": 120,
+            "label": "B+ / Fuse"
+          },
+          {
+            "x": 270,
+            "y": 340,
+            "label": "Relay 30/87"
+          },
+          {
+            "x": 680,
+            "y": 340,
+            "label": "Aux Lamps"
+          }
+        ]
+      }
+    ]
+  }
+]

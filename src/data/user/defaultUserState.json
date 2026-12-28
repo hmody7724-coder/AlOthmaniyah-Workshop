@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "prefs": {
+    "lang": "ar",
+    "theme": "dark",
+    "photoMode": "studio",
+    "orientationMode": "auto"
+  },
+  "ownedTools": {},
+  "partOverrides": {},
+  "shoppingList": [],
+  "historyLog": [],
+  "notes": [
+    {
+      "id": "note-welcome",
+      "vehicle_id": "crown_vic_2007",
+      "title": "مراجعة العداد الفعلي قبل جدول الصيانة القادم",
+      "body": "تم حفظ رقم الشاصي 2FAFP72WX7X158170. باقي تصوير لوحة الباب (Door Jamb) لإدخال كود البوية والدفرنس والقير الرسمي، وصورة لوحة بيانات الربع FZJ71.",
+      "updatedAt": "2026-12-28T13:30:00Z",
+      "images": []
+    }
+  ],
+  "maintenanceLogs": [
+    {
+      "id": "log-seed-1",
+      "vehicle_id": "crown_vic_2007",
+      "date": "2026-12-28",
+      "odometer_km": "411334 (معروض) / +460,000 (تقديري)",
+      "title": "تسجيل السيارة في تطبيق ورشة العيتمانية",
+      "cost_sar": 0,
+      "notes": "نقطة بداية للسجل الرقمي — يُضاف كل تغيير زيت، فلتر، أو قطعة مع رقمها وتكلفتها."
+    }
+  ],
+  "customWiring": {
+    "crown_vic_2007": {
+      "show": true,
+      "locked": false,
+      "strokes": [],
+      "components": []
+    },
+    "lc70_2006": {
+      "show": true,
+      "locked": false,
+      "strokes": [],
+      "components": []
+    }
+  },
+  "repairViewState": {}
+}

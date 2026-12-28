@@ -1,0 +1,27 @@
+{
+  "name": "al-othmaniyah-workshop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Al-Othmaniyah Garage Offline Android Tablet Workshop App (Crown Victoria 2007 & Land Cruiser FZJ71 2006)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "lucide-react": "^1.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}

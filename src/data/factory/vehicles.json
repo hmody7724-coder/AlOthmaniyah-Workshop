@@ -1,0 +1,144 @@
+[
+  {
+    "id": "crown_vic_2007",
+    "bay": "BAY 01",
+    "order": 1,
+    "make_ar": "فورد",
+    "make_en": "Ford",
+    "name_ar": "فورد كراون فكتوريا LX",
+    "name_en": "Ford Crown Victoria LX",
+    "short_ar": "الفكتوريا 2007",
+    "short_en": "Crown Vic 2007",
+    "year": 2007,
+    "spec_ar": "مواصفات خليجي / سعودي",
+    "spec_en": "GCC / Saudi Spec",
+    "engine_ar": "4.6L Modular V8 (SOHC 2V)",
+    "engine_en": "4.6L Modular V8 (SOHC 2V)",
+    "transmission_ar": "أوتوماتيك 4 سرعات (4R75E — يُؤكّد من لوحة الباب)",
+    "transmission_en": "4-Speed Auto (confirm TR code on door jamb)",
+    "drivetrain_ar": "دفع خلفي RWD",
+    "drivetrain_en": "RWD",
+    "vin": "2FAFP72WX7X158170",
+    "vin_verified": true,
+    "paint_code": "PENDING_DOOR_PLATE",
+    "axle_code": "PENDING_DOOR_PLATE",
+    "production_date": "PENDING_DOOR_PLATE",
+    "odometer_note_ar": "تنبيه العداد: القراءة المعروضة سابقاً 411,334 كم — التقدير الفعلي يتجاوز 460,000 كم (يُرجى التحديث عند القراءة الجديدة ومراعاة ذلك في جدول الصيانة).",
+    "odometer_note_en": "Odometer alert: Displayed reading previously 411,334 km — estimated actual >460,000 km (factor this into maintenance intervals).",
+    "odometer_displayed_km": 411334,
+    "odometer_estimated_km": 460000,
+    "images": {
+      "studio": "./assets/vehicles/crown-vic-studio.webp",
+      "original": "./assets/vehicles/crown-vic-original.webp"
+    },
+    "specs_status": [
+      {
+        "label_ar": "رقم الشاصي VIN",
+        "label_en": "VIN",
+        "value": "2FAFP72WX7X158170",
+        "verified": true
+      },
+      {
+        "label_ar": "المواصفات",
+        "label_en": "Region Spec",
+        "value": "GCC / Saudi Arabia",
+        "verified": true
+      },
+      {
+        "label_ar": "المحرك",
+        "label_en": "Engine",
+        "value": "4.6L V8 2V SOHC",
+        "verified": true
+      },
+      {
+        "label_ar": "كود البوية (EXT PNT)",
+        "label_en": "Paint Code",
+        "value": "بانتظار لوحة الباب",
+        "verified": false
+      },
+      {
+        "label_ar": "كود الدفرنس (AXLE)",
+        "label_en": "Axle Code",
+        "value": "بانتظار لوحة الباب",
+        "verified": false
+      },
+      {
+        "label_ar": "كود القير (TR)",
+        "label_en": "Trans Code",
+        "value": "بانتظار لوحة الباب",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "lc70_2006",
+    "bay": "BAY 02",
+    "order": 2,
+    "make_ar": "تويوتا",
+    "make_en": "Toyota",
+    "name_ar": "لاندكروزر ربع FZJ71",
+    "name_en": "Land Cruiser 70 (FZJ71)",
+    "short_ar": "الربع 2006",
+    "short_en": "LC70 Rubu' 2006",
+    "year": 2006,
+    "spec_ar": "مواصفات خليجي / سعودي",
+    "spec_en": "GCC / Saudi Spec",
+    "engine_ar": "4.5L 1FZ-FE (6 سلندر خطي بنزين)",
+    "engine_en": "4.5L 1FZ-FE Inline-6 Petrol",
+    "transmission_ar": "قير عادي (يدوي — دبل 4WD)",
+    "transmission_en": "Manual 5-Speed (4WD)",
+    "drivetrain_ar": "دفع رباعي 4WD",
+    "drivetrain_en": "4WD",
+    "vin": "PENDING_DATA_PLATE",
+    "vin_verified": false,
+    "paint_code": "PENDING_DATA_PLATE",
+    "axle_code": "PENDING_DATA_PLATE",
+    "production_date": "PENDING_DATA_PLATE",
+    "odometer_note_ar": "أضف رقم الشاصي وصورة بليت البيانات (C/TR/A/TM) في الحجّرة الأمامية لتوثيق الكود الرسمي.",
+    "odometer_note_en": "Add chassis/VIN and firewall data plate (C/TR/A/TM) to lock official build codes.",
+    "odometer_displayed_km": null,
+    "odometer_estimated_km": null,
+    "images": {
+      "studio": "./assets/vehicles/lc70-studio.webp",
+      "original": "./assets/vehicles/lc70-original.webp"
+    },
+    "specs_status": [
+      {
+        "label_ar": "الموديل / الرمز",
+        "label_en": "Model Code",
+        "value": "FZJ71 (GCC)",
+        "verified": true
+      },
+      {
+        "label_ar": "المحرك",
+        "label_en": "Engine",
+        "value": "1FZ-FE 4.5L I6 Petrol",
+        "verified": true
+      },
+      {
+        "label_ar": "القير والدفع",
+        "label_en": "Drivetrain",
+        "value": "Manual / 4WD",
+        "verified": true
+      },
+      {
+        "label_ar": "رقم الشاصي (Frame No.)",
+        "label_en": "Chassis / VIN",
+        "value": "بانتظار لوحة البيانات",
+        "verified": false
+      },
+      {
+        "label_ar": "كود البوية (COLOR)",
+        "label_en": "Color Code",
+        "value": "بانتظار لوحة البيانات",
+        "verified": false
+      },
+      {
+        "label_ar": "كود الدفرنس/القير (A/TM)",
+        "label_en": "Axle/Trans",
+        "value": "بانتظار لوحة البيانات",
+        "verified": false
+      }
+    ]
+  }
+]

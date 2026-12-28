@@ -1,0 +1,56 @@
+[
+  {
+    "code": "P0171",
+    "sys": "Fuel / Air",
+    "ar": "خليط هواء-بنزين فقير (Bank 1) — افحص تسريب الهواء، الليّات، حساس MAF، وصفاية البنزين.",
+    "en": "System Too Lean (Bank 1) — inspect vacuum leaks, MAF sensor, fuel pressure/filter."
+  },
+  {
+    "code": "P0174",
+    "sys": "Fuel / Air",
+    "ar": "خليط هواء-بنزين فقير (Bank 2) — غالباً تسريب مشترك بالثلاجة أو ضغط البنزين إذا تزامن مع P0171.",
+    "en": "System Too Lean (Bank 2) — common intake leak or fuel supply issue when paired with P0171."
+  },
+  {
+    "code": "P0191",
+    "sys": "Fuel Rail",
+    "ar": "قراءة حساس ضغط مسطرة البنزين (FRPS) خارج النطاق — شائع في فحص منظومة الوقود بفورد.",
+    "en": "Fuel Rail Pressure Sensor Range/Performance — verify sensor, vacuum line, and live rail pressure."
+  },
+  {
+    "code": "P0300",
+    "sys": "Ignition",
+    "ar": "تفتفة / عدم احتراق عشوائي في أكثر من سلندر — افحص البواجي والكويلات وضغط الوقود.",
+    "en": "Random/Multiple Cylinder Misfire Detected — check plugs, coils, fuel delivery, grounds."
+  },
+  {
+    "code": "P0420",
+    "sys": "Catalyst",
+    "ar": "كفاءة دبة التلوث (Bank 1) أقل من الحد — تحقق من حساسات الأكسجين والتسريبات قبل التغيير.",
+    "en": "Catalyst System Efficiency Below Threshold (Bank 1) — check exhaust leaks & O2 sensors first."
+  },
+  {
+    "code": "P0442",
+    "sys": "EVAP",
+    "ar": "تسريب بسيط في نظام تبخير البنزين — افحص غطاء التانكي وليات الكانستر.",
+    "en": "EVAP System Small Leak Detected — check fuel cap seal and purge/vent hoses."
+  },
+  {
+    "code": "P0505",
+    "sys": "Idle",
+    "ar": "خلل في نظام التحكم بالآيدل (Idle Control) — نظّف الثروتل وتحقق من التسريبات.",
+    "en": "Idle Control System Malfunction — clean throttle body, check IAC/TPS and vacuum lines."
+  },
+  {
+    "code": "P0562",
+    "sys": "Power",
+    "ar": "جهد النظام منخفض — افحص البطارية، الدينمو، والأرضي الرئيسي وتآكل الكيابل.",
+    "en": "System Voltage Low — load test battery, alternator output, and main ground straps."
+  },
+  {
+    "code": "P0705",
+    "sys": "Transmission",
+    "ar": "خلل في دائرة حساس وضع القير (Range Sensor) — تحقق من الضفيرة والمحاذاة.",
+    "en": "Transmission Range Sensor Circuit Malfunction — inspect connector and linkage alignment."
+  }
+]

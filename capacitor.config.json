@@ -1,0 +1,14 @@
+{
+  "appId": "sa.alothmaniyah.workshop",
+  "appName": "ورشة العيتمانية",
+  "webDir": "dist",
+  "backgroundColor": "#0E1115",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
