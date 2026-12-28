@@ -1,37 +1,30 @@
 import React, { useMemo, useState } from 'react';
-import { Copy, Download, Check, Wrench } from 'lucide-react';
+import { Copy, Download, Check, Wrench, X } from 'lucide-react';
 import toolsCatalog from '../data/factory/toolsCatalog.json';
 import { STR } from '../data/i18n.js';
 import { copyTextSafe, downloadDeficitPng } from '../utils/exporters.js';
-
-function ToolSilhouette({ kind }) {
-  const stroke = '#F59E0B';
-  switch (kind) {
-    case 'socket':
-      return <svg width="28" height="28" viewBox="0 0 28 28"><rect x="7" y="4" width="14" height="20" rx="2" fill="none" stroke={stroke} strokeWidth="2" /><line x1="7" y1="10" x2="21" y2="10" stroke={stroke} strokeWidth="1.5" /></svg>;
-    case 'meter':
-      return <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="3" width="16" height="22" rx="3" fill="none" stroke={stroke} strokeWidth="2" /><rect x="9" y="6" width="10" height="6" fill="rgba(245,158,11,0.25)" stroke={stroke} strokeWidth="1" /><circle cx="14" cy="18" r="4" fill="none" stroke={stroke} strokeWidth="1.5" /></svg>;
-    case 'iron':
-      return <svg width="28" height="28" viewBox="0 0 28 28"><line x1="4" y1="24" x2="20" y2="8" stroke={stroke} strokeWidth="2.5" strokeLinecap="round" /><polygon points="19,7 24,4 21,9" fill={stroke} /></svg>;
-    case 'stand':
-      return <svg width="28" height="28" viewBox="0 0 28 28"><polygon points="14,5 6,24 22,24" fill="none" stroke={stroke} strokeWidth="2" /><line x1="10" y1="15" x2="18" y2="15" stroke={stroke} strokeWidth="2" /></svg>;
-    default:
-      return <Wrench size={20} color={stroke} />;
-  }
-}
 
 export default function ToolsView({ lang, userState, updateUserState, notify }) {
   const t = STR[lang];
   const [filter, setFilter] = useState('all'); // all | deficit
   const [cat, setCat] = useState('all');
+  const [selectedTool, setSelectedTool] = useState(null);
 
   const cats = [
     { id: 'all', label: lang === 'ar' ? 'الكل' : 'All' },
-    { id: 'sockets', label: lang === 'ar' ? 'حبات وعزم' : 'Sockets/Torque' },
-    { id: 'electrical', label: lang === 'ar' ? 'كهرباء ولحام' : 'Electrical' },
-    { id: 'diagnostic', label: lang === 'ar' ? 'فحص وتشخيص' : 'Diagnostics' },
-    { id: 'safety', label: lang === 'ar' ? 'سلامة ورفع' : 'Safety' },
-    { id: 'hand', label: lang === 'ar' ? 'أدوات يدوية' : 'Hand Tools' }
+    { id: 'sockets', label: lang === 'ar' ? 'حبات (Sockets)' : 'Sockets' },
+    { id: 'ratchets_torque', label: lang === 'ar' ? 'يدات وعزم' : 'Ratchets & Torque' },
+    { id: 'wrenches', label: lang === 'ar' ? 'مفاتيح' : 'Wrenches' },
+    { id: 'pliers', label: lang === 'ar' ? 'زراديات' : 'Pliers' },
+    { id: 'screwdrivers_bits', label: lang === 'ar' ? 'مفكات ورؤوس' : 'Drivers & Bits' },
+    { id: 'auto_electrical', label: lang === 'ar' ? 'كهرباء السيارات' : 'Auto Electrical' },
+    { id: 'soldering_micro', label: lang === 'ar' ? 'لحام وهوت إير' : 'Soldering & SMD' },
+    { id: 'diagnostics', label: lang === 'ar' ? 'فحص وتشخيص' : 'Diagnostics' },
+    { id: 'safety_lifting', label: lang === 'ar' ? 'رفع وسلامة' : 'Lifting & Safety' },
+    { id: 'trim_clips', label: lang === 'ar' ? 'ديكور وكلبسات' : 'Trim & Clips' },
+    { id: 'power_tools', label: lang === 'ar' ? 'عدد كهربائية' : 'Power Tools' },
+    { id: 'consumables', label: lang === 'ar' ? 'مستهلكات وسوائل' : 'Consumables' },
+    { id: 'vehicle_specialty', label: lang === 'ar' ? 'صيانة الربع والفورد' : 'LC70 & Ford Spec' }
   ];
 
   const missing = useMemo(() => toolsCatalog.filter((x) => !userState.ownedTools[x.id]), [userState.ownedTools]);
@@ -43,7 +36,8 @@ export default function ToolsView({ lang, userState, updateUserState, notify }) 
     });
   }, [filter, cat, userState.ownedTools]);
 
-  const toggleOwned = (id) => {
+  const toggleOwned = (id, e) => {
+    if (e) e.stopPropagation();
     updateUserState((prev) => ({
       ...prev,
       ownedTools: { ...prev.ownedTools, [id]: !prev.ownedTools[id] }
@@ -90,38 +84,97 @@ export default function ToolsView({ lang, userState, updateUserState, notify }) 
         {shown.map((item) => {
           const owned = Boolean(userState.ownedTools[item.id]);
           return (
-            <button
+            <div
               key={item.id}
-              className="panel panel-pad"
-              onClick={() => toggleOwned(item.id)}
+              className="panel"
+              onClick={() => setSelectedTool(item)}
               style={{
-                display: 'flex', alignItems: 'center', gap: 12, textAlign: 'start',
+                display: 'flex', alignItems: 'center', gap: 12, padding: 10, cursor: 'pointer',
                 borderColor: owned ? 'rgba(16,185,129,0.55)' : 'var(--border)',
                 background: owned ? 'var(--green-soft)' : 'var(--surface)'
               }}
             >
               <div style={{
-                width: 44, height: 44, borderRadius: 10, background: 'var(--surface-2)',
-                border: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0
+                width: 60, height: 60, borderRadius: 10, background: '#FFFFFF',
+                border: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', flexShrink: 0
               }}>
-                <ToolSilhouette kind={item.icon} />
+                <img
+                  src={item.img}
+                  alt={lang === 'ar' ? item.name_ar : item.name_en}
+                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                  onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                />
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <div style={{ fontWeight: 700, fontSize: 13.5 }}>{lang === 'ar' ? item.name_ar : item.name_en}</div>
-                <div className="mono" style={{ fontSize: 11.5, color: 'var(--ink-muted)' }}>{item.spec}</div>
+                <div style={{ fontWeight: 700, fontSize: 13.5, lineHeight: 1.3 }}>{lang === 'ar' ? item.name_ar : item.name_en}</div>
+                <div style={{ fontSize: 11, color: 'var(--ink-muted)' }}>{lang === 'ar' ? item.name_en : item.name_ar}</div>
+                <div className="mono" style={{ fontSize: 11, color: 'var(--amber)', marginTop: 2 }}>{item.spec}</div>
               </div>
-              <div style={{
-                width: 28, height: 28, borderRadius: 8,
-                background: owned ? 'var(--green)' : 'var(--surface-3)',
-                border: `1px solid ${owned ? 'var(--green)' : 'var(--border-strong)'}`,
-                color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0
-              }}>
-                {owned && <Check size={16} />}
-              </div>
-            </button>
+              <button
+                type="button"
+                aria-label="Toggle Owned"
+                onClick={(e) => toggleOwned(item.id, e)}
+                style={{
+                  width: 32, height: 32, borderRadius: 8,
+                  background: owned ? 'var(--green)' : 'var(--surface-3)',
+                  border: `1px solid ${owned ? 'var(--green)' : 'var(--border-strong)'}`,
+                  color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0
+                }}
+              >
+                {owned && <Check size={18} />}
+              </button>
+            </div>
           );
         })}
       </div>
+
+      {selectedTool && (
+        <div
+          onClick={() => setSelectedTool(null)}
+          style={{
+            position: 'fixed', inset: 0, zIndex: 150, background: 'rgba(0,0,0,0.72)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16
+          }}
+        >
+          <div
+            className="panel panel-pad"
+            onClick={(e) => e.stopPropagation()}
+            style={{ maxWidth: 420, width: '100%', display: 'flex', flexDirection: 'column', gap: 12 }}
+          >
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8 }}>
+              <div>
+                <h3 style={{ fontSize: 17 }}>{lang === 'ar' ? selectedTool.name_ar : selectedTool.name_en}</h3>
+                <div style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>{lang === 'ar' ? selectedTool.name_en : selectedTool.name_ar}</div>
+              </div>
+              <button className="btn btn-sm" onClick={() => setSelectedTool(null)}><X size={16} /></button>
+            </div>
+
+            <div style={{ width: '100%', height: 220, borderRadius: 12, background: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', border: '1px solid var(--border)' }}>
+              <img
+                src={selectedTool.img}
+                alt={selectedTool.name_en}
+                style={{ width: '92%', height: '92%', objectFit: 'contain' }}
+              />
+            </div>
+
+            <div className="panel-flat" style={{ padding: 12 }}>
+              <div className="mono" style={{ fontSize: 12, color: 'var(--amber)', marginBottom: 6 }}>{selectedTool.spec}</div>
+              <div style={{ fontSize: 13.5, lineHeight: 1.5 }}>
+                {lang === 'ar' ? selectedTool.usage_ar : selectedTool.usage_en}
+              </div>
+            </div>
+
+            <button
+              className={`btn ${userState.ownedTools[selectedTool.id] ? 'btn-green' : 'btn-primary'}`}
+              onClick={() => toggleOwned(selectedTool.id)}
+            >
+              {userState.ownedTools[selectedTool.id]
+                ? (lang === 'ar' ? '✓ متوفرة بالورشة (اضغط لتغييرها لناقص)' : '✓ Owned (tap to mark missing)')
+                : (lang === 'ar' ? 'تحديد كـ متوفرة في الورشة' : 'Mark as Owned')}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
