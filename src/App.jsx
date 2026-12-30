@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Globe, Sun, Moon, Camera, ArrowRight, ArrowLeft, DownloadCloud, X } from 'lucide-react';
+import { Globe, Sun, Moon, Camera, ArrowRight, ArrowLeft, DownloadCloud, X, RefreshCw } from 'lucide-react';
 import { CapacitorUpdater } from '@capgo/capacitor-updater';
 import vehicles from './data/factory/vehicles.json';
 import { STR } from './data/i18n.js';
@@ -21,6 +21,7 @@ export default function App() {
   const [toast, setToast] = useState('');
   const [updateInfo, setUpdateInfo] = useState(null);
   const [updating, setUpdating] = useState(false);
+  const [checkingUpdate, setCheckingUpdate] = useState(false);
 
   const lang = userState.prefs.lang || 'ar';
   const theme = userState.prefs.theme || 'dark';
@@ -37,28 +38,41 @@ export default function App() {
     document.documentElement.setAttribute('data-theme', theme);
   }, [lang, theme]);
 
-  // إخبار CapacitorUpdater أن النسخة الحالية تعمل بنجاح + فحص وجود تحديث جديد على GitHub
-  useEffect(() => {
-    const checkUpdate = async () => {
-      try {
-        await CapacitorUpdater.notifyAppReady();
-      } catch (e) {
-        // المتصفح العادي أو وضع التطوير لا يدعم CapacitorUpdater
-      }
+  const notify = (msg) => {
+    setToast(msg);
+    setTimeout(() => setToast((cur) => (cur === msg ? '' : cur)), 2800);
+  };
 
-      try {
-        const res = await fetch(`${UPDATE_CHECK_URL}?t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) return;
-        const data = await res.json();
-        const currentVer = localStorage.getItem('aw_ota_version') || '0';
-        if (data && data.version && String(data.version) !== String(currentVer)) {
-          setUpdateInfo(data);
-        }
-      } catch (e) {
-        // التطبيق أوفلاين — نكمل طبيعي بدون أي إزعاج
+  const checkUpdate = async (isManual = false) => {
+    if (isManual) setCheckingUpdate(true);
+    try {
+      await CapacitorUpdater.notifyAppReady();
+    } catch (e) {
+      // المتصفح العادي أو وضع التطوير
+    }
+
+    try {
+      const res = await fetch(`${UPDATE_CHECK_URL}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) {
+        if (isManual) notify(lang === 'ar' ? `فشل الفحص (${res.status}) — تأكد أن المستودع Public` : `Check failed (${res.status})`);
+        return;
       }
-    };
-    checkUpdate();
+      const data = await res.json();
+      const currentVer = localStorage.getItem('aw_ota_version') || '0';
+      if (data && data.version && String(data.version) !== String(currentVer)) {
+        setUpdateInfo(data);
+      } else if (isManual) {
+        notify(lang === 'ar' ? `أنت على آخر نسخة (#${currentVer})` : `Up to date (#${currentVer})`);
+      }
+    } catch (e) {
+      if (isManual) notify(lang === 'ar' ? 'لا يوجد اتصال بالإنترنت أو المستودع خاص (Private)' : 'Offline or repo is private');
+    } finally {
+      if (isManual) setCheckingUpdate(false);
+    }
+  };
+
+  useEffect(() => {
+    checkUpdate(false);
   }, []);
 
   const handleApplyUpdate = async () => {
@@ -79,11 +93,6 @@ export default function App() {
 
   const updateUserState = (updater) => {
     setUserState((prev) => (typeof updater === 'function' ? updater(prev) : updater));
-  };
-
-  const notify = (msg) => {
-    setToast(msg);
-    setTimeout(() => setToast((cur) => (cur === msg ? '' : cur)), 2400);
   };
 
   const toggleLang = () => {
@@ -114,7 +123,6 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      {/* Physically pinned TOP-RIGHT AR/EN toggle (never flips sides!) */}
       <button className="lang-fixed-btn" onClick={toggleLang} aria-label="Toggle Language">
         <Globe size={15} /> {lang === 'ar' ? 'EN' : 'عربي'}
       </button>
@@ -146,6 +154,14 @@ export default function App() {
         </div>
 
         <div className="topbar-actions">
+          <button
+            className="icon-pill"
+            onClick={() => checkUpdate(true)}
+            disabled={checkingUpdate}
+            title={lang === 'ar' ? 'فحص التحديثات' : 'Check for updates'}
+          >
+            <RefreshCw size={15} /> <span className="hide-sm">{checkingUpdate ? '...' : (lang === 'ar' ? 'تحديث' : 'Update')}</span>
+          </button>
           <button className={`icon-pill ${photoMode === 'original' ? 'active' : ''}`} onClick={togglePhotoMode} title={lang === 'ar' ? 'تبديل نوع الصور' : 'Switch photo style'}>
             <Camera size={15} /> <span className="hide-sm">{photoMode === 'original' ? t.photoOriginal : t.photoStudio}</span>
           </button>
@@ -216,7 +232,6 @@ export default function App() {
         )}
       </main>
 
-      {/* نافذة إشعار التحديث التلقائي OTA */}
       {updateInfo && (
         <div style={{
           position: 'fixed', inset: 0, zIndex: 180, background: 'rgba(0,0,0,0.72)',
