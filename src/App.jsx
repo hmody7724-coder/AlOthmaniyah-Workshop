@@ -12,7 +12,8 @@ import MaintenanceView from './components/MaintenanceView.jsx';
 import WorkshopToolsView from './components/WorkshopToolsView.jsx';
 import SettingsView from './components/SettingsView.jsx';
 
-const UPDATE_CHECK_URL = 'https://github.com/hmody7724-coder/AlOthmaniyah-Workshop/releases/latest/download/version.json';
+// استخدام GitHub API الرسمي لتفادي حظر CORS داخل WebView / LDPlayer / التابلت
+const GITHUB_API_LATEST = 'https://api.github.com/repos/hmody7724-coder/AlOthmaniyah-Workshop/releases/latest';
 
 export default function App() {
   const [userState, setUserState] = useState(() => loadUserState());
@@ -40,7 +41,7 @@ export default function App() {
 
   const notify = (msg) => {
     setToast(msg);
-    setTimeout(() => setToast((cur) => (cur === msg ? '' : cur)), 2800);
+    setTimeout(() => setToast((cur) => (cur === msg ? '' : cur)), 3200);
   };
 
   const checkUpdate = async (isManual = false) => {
@@ -48,24 +49,45 @@ export default function App() {
     try {
       await CapacitorUpdater.notifyAppReady();
     } catch (e) {
-      // المتصفح العادي أو وضع التطوير
+      // وضع التطوير / المتصفح
     }
 
     try {
-      const res = await fetch(`${UPDATE_CHECK_URL}?t=${Date.now()}`, { cache: 'no-store' });
+      const res = await fetch(`${GITHUB_API_LATEST}?t=${Date.now()}`, {
+        headers: { Accept: 'application/vnd.github+json' },
+        cache: 'no-store'
+      });
+
       if (!res.ok) {
-        if (isManual) notify(lang === 'ar' ? `فشل الفحص (${res.status}) — تأكد أن المستودع Public` : `Check failed (${res.status})`);
+        if (isManual) notify(lang === 'ar' ? `فشل الفحص من GitHub (كود ${res.status})` : `GitHub error (${res.status})`);
         return;
       }
-      const data = await res.json();
+
+      const release = await res.json();
+      // استخراج رقم التحديث من اسم الإصدار مثل: "Latest Workshop Update (#17)"
+      const match = (release.name || '').match(/#(\d+)/);
+      const latestVer = match ? match[1] : String(release.published_at || release.id || '0');
+      const distAsset = (release.assets || []).find((a) => a.name === 'dist.zip');
+
+      if (!distAsset) {
+        if (isManual) notify(lang === 'ar' ? 'لم يتم العثور على حزمة dist.zip في الإصدار' : 'dist.zip not found in release');
+        return;
+      }
+
       const currentVer = localStorage.getItem('aw_ota_version') || '0';
-      if (data && data.version && String(data.version) !== String(currentVer)) {
-        setUpdateInfo(data);
+      if (String(latestVer) !== String(currentVer)) {
+        setUpdateInfo({
+          version: latestVer,
+          url: distAsset.browser_download_url,
+          name: release.name
+        });
       } else if (isManual) {
         notify(lang === 'ar' ? `أنت على آخر نسخة (#${currentVer})` : `Up to date (#${currentVer})`);
       }
-    } catch (e) {
-      if (isManual) notify(lang === 'ar' ? 'لا يوجد اتصال بالإنترنت أو المستودع خاص (Private)' : 'Offline or repo is private');
+    } catch (err) {
+      if (isManual) {
+        notify(lang === 'ar' ? `تعذّر الاتصال: ${err?.message || 'تأكد من النت'}` : `Connection failed: ${err?.message || 'Offline'}`);
+      }
     } finally {
       if (isManual) setCheckingUpdate(false);
     }
@@ -85,9 +107,9 @@ export default function App() {
       });
       localStorage.setItem('aw_ota_version', String(updateInfo.version));
       await CapacitorUpdater.set(bundle);
-    } catch (e) {
+    } catch (err) {
       setUpdating(false);
-      notify(lang === 'ar' ? 'تعذّر تحميل التحديث، تأكد من الاتصال بالإنترنت' : 'Update failed, check connection');
+      notify(lang === 'ar' ? `فشل التحميل: ${err?.message || 'تحقق من النت'}` : `Download failed: ${err?.message || 'Error'}`);
     }
   };
 
