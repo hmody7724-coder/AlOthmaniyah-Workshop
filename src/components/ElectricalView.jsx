@@ -3,6 +3,7 @@ import {
   AlertTriangle, Eye, EyeOff, Lock, Unlock, PenTool, Minus, Undo2, Trash2, Zap, Plus
 } from 'lucide-react';
 import elecData from '../data/factory/electrical.json';
+import FordFuseBoxView from './FordFuseBoxView.jsx';
 
 function ComponentSymbol({ comp }) {
   const { type, x, y, label, pins } = comp;
@@ -66,14 +67,31 @@ function ComponentSymbol({ comp }) {
 export default function ElectricalView({ lang, vehicle, userState, updateUserState, notify }) {
   const sheet = useMemo(() => elecData.find((d) => d.vehicle_id === vehicle.id) || elecData[0], [vehicle.id]);
   const [selectedCircuit, setSelectedCircuit] = useState(sheet.circuits[0]?.id || null);
+  const [openFuseBox, setOpenFuseBox] = useState(null); // "interior" | "engine" | null
   const [tool, setTool] = useState('select'); // select | freehand | line | relay4 | relay5 | fuse | resistor | switch | ground
   const [wireColor, setWireColor] = useState('#F59E0B');
   const [drawingPts, setDrawingPts] = useState([]);
   const [lineStart, setLineStart] = useState(null);
   const svgRef = useRef(null);
 
+  const isFord =
+    vehicle?.id?.toLowerCase().includes('ford') ||
+    vehicle?.id?.toLowerCase().includes('crown') ||
+    vehicle?.name_ar?.includes('فورد') ||
+    vehicle?.name_en?.toLowerCase().includes('crown');
+
   const layer = userState.customWiring[vehicle.id] || { show: true, locked: false, strokes: [], components: [] };
   const activeCircuit = sheet.circuits.find((c) => c.id === selectedCircuit) || null;
+
+  // عرض علبة الفيوزات التفاعلية (الداخلية أو الخارجية) عند الضغط عليها
+  if (openFuseBox) {
+    return (
+      <FordFuseBoxView
+        initialBox={openFuseBox}
+        onBack={() => setOpenFuseBox(null)}
+      />
+    );
+  }
 
   const setLayer = (updater) => {
     updateUserState((prev) => {
@@ -127,7 +145,6 @@ export default function ElectricalView({ lang, vehicle, userState, updateUserSta
       if (!lineStart) {
         setLineStart([x, y]);
       } else {
-        // Snap lightly to horizontal/vertical if within 16px
         const dx = Math.abs(x - lineStart[0]);
         const dy = Math.abs(y - lineStart[1]);
         const endPt = dx < 16 ? [lineStart[0], y] : dy < 16 ? [x, lineStart[1]] : [x, y];
@@ -177,6 +194,64 @@ export default function ElectricalView({ lang, vehicle, userState, updateUserSta
         <AlertTriangle size={18} style={{ color: 'var(--amber)', flexShrink: 0 }} />
         <span>{lang === 'ar' ? sheet.disclaimer_ar : sheet.disclaimer_en}</span>
       </div>
+
+      {/* أول شغلتين في القائمة: علبة الفيوزات الداخلية + الخارجية (فورد كراون فيكتوريا 2007) */}
+      {isFord && (
+        <div className="panel panel-pad" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <h3 style={{ fontSize: 15, marginBottom: 4, color: 'var(--amber)' }}>
+            {lang === 'ar' ? 'علب الفيوزات التفاعلية — كراون فيكتوريا 2007' : 'Interactive Fuse Boxes — 2007 Crown Victoria'}
+          </h3>
+          <div className="cards-auto" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
+            <button
+              className="panel-flat"
+              onClick={() => setOpenFuseBox('interior')}
+              style={{
+                padding: '14px',
+                textAlign: 'start',
+                borderColor: 'var(--amber)',
+                background: 'var(--amber-soft)',
+                cursor: 'pointer'
+              }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <span style={{ fontWeight: 700, fontSize: 14 }}>
+                  {lang === 'ar' ? '1. علبة الفيوزات الداخلية (تحت الدركسون)' : '1. Interior Fuse Box (Under Dash)'}
+                </span>
+                <span className="badge badge-muted mono">CJB</span>
+              </div>
+              <div style={{ fontSize: 12, color: 'var(--ink-muted)', marginTop: 4 }}>
+                {lang === 'ar'
+                  ? 'اضغط لعرض العلبة التفاعلية بالألوان + القائمة الكاملة (الولاعة، المسجل، الطبلون، الأبواب...)'
+                  : 'Tap for interactive color-coded box + full list (Cigar lighter, Radio, Cluster, Doors...)'}
+              </div>
+            </button>
+
+            <button
+              className="panel-flat"
+              onClick={() => setOpenFuseBox('engine')}
+              style={{
+                padding: '14px',
+                textAlign: 'start',
+                borderColor: 'var(--amber)',
+                background: 'var(--amber-soft)',
+                cursor: 'pointer'
+              }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <span style={{ fontWeight: 700, fontSize: 14 }}>
+                  {lang === 'ar' ? '2. علبة الفيوزات الخارجية (الكبوت)' : '2. Engine Bay Fuse Box (Under Hood)'}
+                </span>
+                <span className="badge badge-muted mono">BJB</span>
+              </div>
+              <div style={{ fontSize: 12, color: 'var(--ink-muted)', marginTop: 4 }}>
+                {lang === 'ar'
+                  ? 'اضغط لعرض العلبة التفاعلية بالألوان + القائمة الكاملة (الطرمبة، المروحة، الكمبيوتر، السلف...)'
+                  : 'Tap for interactive color-coded box + full list (Fuel pump, Fan, PCM, Starter...)'}
+              </div>
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Fuse Grid */}
       <div className="panel panel-pad">
