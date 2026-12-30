@@ -109,7 +109,7 @@ export default function WorkshopToolsView({ lang, onFlashlight }) {
 
   const invCalc = useMemo(() => {
     const rated = Math.max(10, Number(invRatingW) || 100);
-    const safeCont = rated * 0.8; // هامش أمان 80% للتشغيل المستمر
+    const safeCont = rated * 0.8;
     const bulb = Math.max(0.5, Number(bulbWatts) || 9);
     const countSafe = Math.floor(safeCont / bulb);
     const countMax = Math.floor(rated / bulb);
@@ -120,7 +120,7 @@ export default function WorkshopToolsView({ lang, onFlashlight }) {
 
   // 3) حاسبة البطارية ومدة التشغيل
   const [batAh, setBatAh] = useState(100);
-  const [batType, setBatType] = useState('agm'); // agm 50% | lifepo4 85%
+  const [batType, setBatType] = useState('agm');
   const [batLoadW, setBatLoadW] = useState(60);
 
   const batCalc = useMemo(() => {
