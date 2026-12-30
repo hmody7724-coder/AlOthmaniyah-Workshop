@@ -1,0 +1,72 @@
+{
+  "vehicle": "2007 Ford Crown Victoria LX (4.6L 2V)",
+  "diagrams": [
+    {
+      "id": "obd2_dlc",
+      "title_ar": "فيش الفحص OBD-II (Data Link Connector)",
+      "location_ar": "أسفل الطبلون جهة السائق بجانب عمود الدركسون",
+      "fuse": "F16 (20A) في العلبة الداخلية",
+      "pins": [
+        { "pin": "Pin 2", "function_ar": "خط بيانات J1850 Bus (+)", "color": "طابق بالملتيميتر" },
+        { "pin": "Pin 4", "function_ar": "أرضي الشاصي (Chassis Ground)", "color": "أسود (BK)" },
+        { "pin": "Pin 5", "function_ar": "أرضي الإشارة (Signal Ground)", "color": "أسود/أبيض (BK/WH)" },
+        { "pin": "Pin 6", "function_ar": "خط CAN High", "color": "شبكة CAN" },
+        { "pin": "Pin 10", "function_ar": "خط بيانات J1850 Bus (-)", "color": "طابق بالملتيميتر" },
+        { "pin": "Pin 14", "function_ar": "خط CAN Low", "color": "شبكة CAN" },
+        { "pin": "Pin 16", "function_ar": "كهرباء بطارية مستمرة +12V", "color": "من فيوز F16 (20A)" }
+      ],
+      "diagnostic_tip_ar": "إذا جهاز OBD2 ما اشتغل: افحص +12V بين Pin 16 و Pin 4 أولاً، وإذا صفر فحص فيوز F16 (20A)."
+    },
+    {
+      "id": "instrument_cluster",
+      "title_ar": "دائرة الطبلون (Instrument Cluster — عطل الانطفاء المتقطع)",
+      "location_ar": "خلف عدادات الطبلون (فيشين رئيسيين)",
+      "fuse": "F2 (7.5A) + F13 (10A) + F26 (10A) في العلبة الداخلية",
+      "pins": [
+        { "pin": "تغذية مستمرة (Keep Alive)", "function_ar": "كهرباء +12V دائمة لحفظ العداد", "color": "فيوز F2 (7.5A)" },
+        { "pin": "تغذية السويتش (Run/Start)", "function_ar": "كهرباء +12V عند فتح السويتش", "color": "فيوز F13 (10A) و F26 (10A)" },
+        { "pin": "أرضي الطبلون (Ground)", "function_ar": "نقطة التأريض خلف الطبلون (G200 / G201)", "color": "أسود (BK)" },
+        { "pin": "شبكة البيانات (SCP / CAN)", "function_ar": "استقبال قراءات الحرارة والضغط والسرعة من PCM", "color": "مجدول (Twisted Pair)" }
+      ],
+      "diagnostic_tip_ar": "بما أن الطبلون عندك يشتغل دقيقة ويفصل 10 دقائق: افحص أولاً ثبات الـ +12V والأرضي على فيش الطبلون وقت الانطفاء؛ إذا الكهرباء ثابتة فالعطل داخلي في بوردة الطبلون (لحام بارد أو منظم جهد داخلي)."
+    },
+    {
+      "id": "fuel_pump_fpdm",
+      "title_ar": "دائرة طرمبة البنزين ووحدة التحكم (FPDM + Inertia Switch)",
+      "location_ar": "وحدة FPDM ومفتاح الأمان (Inertia Switch) في الشنطة الخلفية جهة السائق",
+      "fuse": "فيوز 4 (20A) + كتاوت 206 في علبة المحرك",
+      "pins": [
+        { "pin": "تغذية الكتاوت 206", "function_ar": "+12V من فيوز 4 إلى مفتاح الأمان في الشنطة", "color": "أخضر/أصفر (DG/YE)" },
+        { "pin": "خرج مفتاح الأمان (Inertia)", "function_ar": "+12V إلى وحدة FPDM", "color": "بني/وردي (BN/PK)" },
+        { "pin": "تحكم الكمبيوتر (FP Duty Cycle)", "function_ar": "إشارة PWM من PCM إلى FPDM", "color": "أبيض (WH)" },
+        { "pin": "تغذية الطرمبة من FPDM", "function_ar": "جهد متغير لطرمبة البنزين داخل التانكي", "color": "أحمر/أسود (RD/BK)" }
+      ],
+      "diagnostic_tip_ar": "إذا السيارة تدور ولا تشتغل: افحص زر الأمان في الشنطة، ثم قس وصول +12V إلى فيش FPDM بالشنطة قبل فك التانكي."
+    },
+    {
+      "id": "cooling_fan",
+      "title_ar": "دائرة مروحة تبريد المحرك (Cooling Fan Module)",
+      "location_ar": "مثبتة على إطار المروحة خلف الرديتر",
+      "fuse": "فيوز 102 (50A JCase) في علبة المحرك",
+      "pins": [
+        { "pin": "تغذية القدرة (+12V)", "function_ar": "تيار عالي مباشر من فيوز 102 (50A)", "color": "سلك سميك أحمر/أزرق" },
+        { "pin": "الأرضي الرئيسي (Ground)", "function_ar": "تأريض قوي على الشاصي الأمامي", "color": "سلك سميك أسود" },
+        { "pin": "سلك التحكم (PWM Control)", "function_ar": "إشارة تحكم بالسرعة من كمبيوتر PCM", "color": "سلك رفيع" }
+      ],
+      "diagnostic_tip_ar": "المروحة تعمل بنظام PWM بدون كتاوت تقليدي؛ ضعف المروحة غالباً من فيش الموديول المتفحم أو ضعف الأرضي."
+    },
+    {
+      "id": "frp_sensor_circuit",
+      "title_ar": "دائرة حساس ضغط مسطرة الوقود (FRP Sensor — كود P0191)",
+      "location_ar": "على مسطرة البخاخات جهة السائق",
+      "fuse": "تغذية مرجعية 5V من كمبيوتر PCM",
+      "pins": [
+        { "pin": "VREF (+5V)", "function_ar": "تغذية مرجعية 5 فولت ثابتة من PCM", "color": "بني/أبيض (BN/WH)" },
+        { "pin": "FRP Signal", "function_ar": "إشارة الضغط الراجعة إلى PCM (حوالي 1.0V – 2.5V)", "color": "أحمر/وردي (RD/PK)" },
+        { "pin": "SIGRTN (Ground)", "function_ar": "أرضي الحساسات الراجع إلى PCM", "color": "رمادي/أحمر (GY/RD)" },
+        { "pin": "ليّ الفاكيوم (Vacuum Hose)", "function_ar": "يقارن ضغط الوقود بضغط الثلاجة", "color": "ليّ مطاطي" }
+      ],
+      "diagnostic_tip_ar": "افصل ليّ الفاكيوم من الحساس وشمّه؛ إذا فيه ريحة بنزين فالحساس منشق داخلياً ويهرب وقود للثلاجة."
+    }
+  ]
+}
