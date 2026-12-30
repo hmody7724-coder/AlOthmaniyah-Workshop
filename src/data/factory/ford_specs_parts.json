@@ -1,0 +1,144 @@
+{
+  "vehicle": {
+    "name_ar": "فورد كراون فيكتوريا 2007 LX (مواصفات خليجي)",
+    "vin": "2FAFP72WX7X158170",
+    "engine": "4.6L SOHC 2V Modular V8 (VIN W)",
+    "transmission": "4R75E Automatic (Transmission Code: Q)",
+    "axle_code": "58",
+    "tire_size": "P235/55R17",
+    "tire_pressure": "35 PSI / 240 kPa"
+  },
+  "fluids": [
+    {
+      "id": "engine_oil",
+      "system_ar": "زيت المحرك (Engine Oil)",
+      "spec": "Ford WSS-M2C930-A / API SN-SP",
+      "viscosity": "5W-20 (مصنع) — أو 5W-30 / 10W-30 لظروف حرارة السعودية والممشى العالي (+460 ألف كم)",
+      "capacity": "6.0 quarts (حوالي 5.7 لتر مع الفلتر)",
+      "notes_ar": "افحص مستوى الزيت بانتظام بسبب وجود تهريب قيد المتابعة حول غطاء البلوف."
+    },
+    {
+      "id": "trans_fluid",
+      "system_ar": "زيت القير الأوتوماتيك (4R75E)",
+      "spec": "Motorcraft MERCON V (مهم جداً: لا تستخدم Mercon SP أو LV)",
+      "viscosity": "MERCON V ATF",
+      "capacity": "حوالي 5.0 لتر (تغيير كارتير وفلتر) / 13.1 لتر (سعة جافة كاملة)",
+      "notes_ar": "القير سبق توضيبه في ورشة خارجية؛ يُفحص المستوى والمحرك شغال وساخن على وضع P."
+    },
+    {
+      "id": "coolant",
+      "system_ar": "ماء الرديتر (Engine Coolant)",
+      "spec": "Ford WSS-M97B51-A1 (Motorcraft Premium Gold — ذهبي)",
+      "viscosity": "تركيز 50/50 ماء مقطر + مركز أصلي",
+      "capacity": "حوالي 13.5 لتر (14.3 quarts)",
+      "notes_ar": "لا تخلط الذهبي مع الأخضر التقليدي إلا بعد غسيل الدورة بالكامل (Flush)."
+    },
+    {
+      "id": "diff_oil",
+      "system_ar": "زيت الدفرنس الخلفي (Rear Axle)",
+      "spec": "Ford WSL-M2C192-A (Motorcraft SAE 75W-140 Synthetic)",
+      "viscosity": "75W-140 تخليقي بالكامل",
+      "capacity": "حوالي 1.9 – 2.1 لتر",
+      "notes_ar": "إذا كان الدفرنس كلتشات (Traction-Lok) يُضاف 4 oz من مانع الاحتكاك XL-3."
+    },
+    {
+      "id": "power_steering",
+      "system_ar": "زيت الدركسون (Power Steering)",
+      "spec": "Motorcraft MERCON V ATF",
+      "viscosity": "MERCON V",
+      "capacity": "حسب المستوى بين MIN و MAX",
+      "notes_ar": "يستخدم نفس زيت القير MERCON V."
+    },
+    {
+      "id": "brake_fluid",
+      "system_ar": "زيت الفرامل (Brake Fluid)",
+      "spec": "Ford ESA-M6C25-A (Motorcraft High Performance DOT 3)",
+      "viscosity": "DOT 3",
+      "capacity": "حسب مستوى الخزان",
+      "notes_ar": "يُستبدل بالكامل كل سنتين لامتصاصه الرطوبة في الأجواء الحارة."
+    }
+  ],
+  "consumable_parts": [
+    {
+      "id": "oil_filter",
+      "name_ar": "فلتر زيت المكينة",
+      "name_en": "Engine Oil Filter",
+      "motorcraft": "FL-820S",
+      "oem": "F1AZ-6731-BD",
+      "notes_ar": "احرص على الأصلي لوجود صمام منع رجوع الزيت (Anti-Drainback)."
+    },
+    {
+      "id": "air_filter",
+      "name_ar": "فلتر هواء المكينة",
+      "name_en": "Engine Air Filter",
+      "motorcraft": "FA-1632",
+      "oem": "F5OZ-9601-BA",
+      "notes_ar": "تنظيف دوري كل 5,000 كم وتبديل كل 15,000 كم بسبب غبار السعودية."
+    },
+    {
+      "id": "fuel_filter",
+      "name_ar": "فلتر البنزين (صفاية)",
+      "name_en": "Fuel Filter",
+      "motorcraft": "FG-986B",
+      "oem": "2M5Z-9155-CA",
+      "notes_ar": "يركب تحت السيارة جهة الشاصي؛ فرّغ ضغط الوقود قبل الفك."
+    },
+    {
+      "id": "spark_plugs",
+      "name_ar": "البواجي (عدد 8)",
+      "name_en": "Spark Plugs (Platinum)",
+      "motorcraft": "SP-493 (AGSF-32PM)",
+      "oem": "4L3Z-12405-AA",
+      "notes_ar": "خلوص البوجي 0.054 بوصة — انتبه من الشد الزائد لأن رأس المكينة ألمنيوم!"
+    },
+    {
+      "id": "ignition_coils",
+      "name_ar": "كويلات الإشعال (عدد 8)",
+      "name_en": "Ignition Coil-On-Plug (COP)",
+      "motorcraft": "DG-508",
+      "oem": "3W7Z-12029-AA",
+      "notes_ar": "استخدم شحم عازل (Dielectric Grease) على الجلدة السفلية عند التركيب."
+    },
+    {
+      "id": "serpentine_belt",
+      "name_ar": "سير المكينة",
+      "name_en": "Serpentine Drive Belt",
+      "motorcraft": "JK6-923 (تأكد من الطول حسب بكرة الدينمو)",
+      "oem": "6W7Z-8620-AA",
+      "notes_ar": "طابق رقم السير القديم أو عدد الأضلاع (6 Ribs) قبل التركيب."
+    },
+    {
+      "id": "thermostat",
+      "name_ar": "بلف الحرارة",
+      "name_en": "Engine Coolant Thermostat (195°F / 91°C)",
+      "motorcraft": "RT-1139",
+      "oem": "F1VY-8575-A",
+      "notes_ar": "تأكد من تركيب الجلدة المطاطية (O-Ring) بشكل سليم لمنع التهريب."
+    },
+    {
+      "id": "trans_filter",
+      "name_ar": "فلتر القير مع الوجه",
+      "name_en": "Automatic Transmission Filter Kit (4R75E)",
+      "motorcraft": "FT-105",
+      "oem": "F6AZ-7A098-A",
+      "notes_ar": "تأكد من إخراج الجلدة القديمة من فتحة الفلتر في القير قبل تركيب الجديد."
+    },
+    {
+      "id": "frp_sensor",
+      "name_ar": "حساس ضغط مسطرة الوقود",
+      "name_en": "Fuel Rail Pressure Sensor (FRP)",
+      "motorcraft": "CM-5229",
+      "oem": "3R3Z-9F972-AA",
+      "notes_ar": "المرتبط مباشرة بكود P0191؛ افحص ليّ الفاكيوم الموصول به."
+    }
+  ],
+  "torque_specs": [
+    { "component_ar": "البواجي (Spark Plugs)", "value": "13 lb-ft (18 Nm)", "warning_ar": "تحذير: الرأس ألمنيوم 4 سنون فقط؛ لا تشدها بقوة زائدة أبداً." },
+    { "component_ar": "مسامير الكويلات (Ignition Coil Bolts)", "value": "44 lb-in (5 Nm)", "warning_ar": "شد خفيف باليد ثم لمسة بسيطة بالمفتاح." },
+    { "component_ar": "صرة زيت المكينة (Oil Drain Plug)", "value": "19 lb-ft (26 Nm)", "warning_ar": "تأكد من سلامة وردة الصرة." },
+    { "component_ar": "مسامير غطاء البلوف (Valve Cover Bolts)", "value": "89 lb-in (10 Nm)", "warning_ar": "يُشد بالتدريج من المنتصف للأطراف." },
+    { "component_ar": "مسامير ثلاجة المكينة (Intake Manifold)", "value": "18 lb-ft (25 Nm) على مرحلتين", "warning_ar": "اتبع تسلسل الشد من المنتصف للأطراف." },
+    { "component_ar": "مسامير كارتير القير (Transmission Pan)", "value": "10 lb-ft (14 Nm)", "warning_ar": "لا تبالغ في الشد حتى لا ينعوج الوجه." },
+    { "component_ar": "صواميل الكفرات (Wheel Lug Nuts)", "value": "100 lb-ft (135 Nm)", "warning_ar": "شد نجمي متقاطع." }
+  ]
+}
