@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Globe, Sun, Moon, Camera, ArrowRight, ArrowLeft } from 'lucide-react';
+import { Globe, Sun, Moon, Camera, ArrowRight, ArrowLeft, DownloadCloud, X } from 'lucide-react';
+import { CapacitorUpdater } from '@capgo/capacitor-updater';
 import vehicles from './data/factory/vehicles.json';
 import { STR } from './data/i18n.js';
 import { loadUserState, saveUserState } from './utils/storage.js';
@@ -11,11 +12,15 @@ import MaintenanceView from './components/MaintenanceView.jsx';
 import WorkshopToolsView from './components/WorkshopToolsView.jsx';
 import SettingsView from './components/SettingsView.jsx';
 
+const UPDATE_CHECK_URL = 'https://github.com/hmody7724-coder/AlOthmaniyah-Workshop/releases/latest/download/version.json';
+
 export default function App() {
   const [userState, setUserState] = useState(() => loadUserState());
   const [route, setRoute] = useState({ view: 'dashboard', vehicleId: null, tab: 'overview', highlightPartId: null, dtcQuery: '' });
   const [flashlight, setFlashlight] = useState(false);
   const [toast, setToast] = useState('');
+  const [updateInfo, setUpdateInfo] = useState(null);
+  const [updating, setUpdating] = useState(false);
 
   const lang = userState.prefs.lang || 'ar';
   const theme = userState.prefs.theme || 'dark';
@@ -31,6 +36,46 @@ export default function App() {
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.documentElement.setAttribute('data-theme', theme);
   }, [lang, theme]);
+
+  // إخبار CapacitorUpdater أن النسخة الحالية تعمل بنجاح + فحص وجود تحديث جديد على GitHub
+  useEffect(() => {
+    const checkUpdate = async () => {
+      try {
+        await CapacitorUpdater.notifyAppReady();
+      } catch (e) {
+        // المتصفح العادي أو وضع التطوير لا يدعم CapacitorUpdater
+      }
+
+      try {
+        const res = await fetch(`${UPDATE_CHECK_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const currentVer = localStorage.getItem('aw_ota_version') || '0';
+        if (data && data.version && String(data.version) !== String(currentVer)) {
+          setUpdateInfo(data);
+        }
+      } catch (e) {
+        // التطبيق أوفلاين — نكمل طبيعي بدون أي إزعاج
+      }
+    };
+    checkUpdate();
+  }, []);
+
+  const handleApplyUpdate = async () => {
+    if (!updateInfo) return;
+    setUpdating(true);
+    try {
+      const bundle = await CapacitorUpdater.download({
+        url: updateInfo.url,
+        version: String(updateInfo.version)
+      });
+      localStorage.setItem('aw_ota_version', String(updateInfo.version));
+      await CapacitorUpdater.set(bundle);
+    } catch (e) {
+      setUpdating(false);
+      notify(lang === 'ar' ? 'تعذّر تحميل التحديث، تأكد من الاتصال بالإنترنت' : 'Update failed, check connection');
+    }
+  };
 
   const updateUserState = (updater) => {
     setUserState((prev) => (typeof updater === 'function' ? updater(prev) : updater));
@@ -170,6 +215,58 @@ export default function App() {
           />
         )}
       </main>
+
+      {/* نافذة إشعار التحديث التلقائي OTA */}
+      {updateInfo && (
+        <div style={{
+          position: 'fixed', inset: 0, zIndex: 180, background: 'rgba(0,0,0,0.72)',
+          display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16
+        }}>
+          <div className="panel panel-pad" style={{ maxWidth: 400, width: '100%', display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--amber)' }}>
+                <DownloadCloud size={22} />
+                <h3 style={{ fontSize: 16.5 }}>
+                  {lang === 'ar' ? 'يوجد تحديث جديد!' : 'New Update Available!'}
+                </h3>
+              </div>
+              {!updating && (
+                <button className="btn btn-sm" onClick={() => setUpdateInfo(null)} aria-label="Close">
+                  <X size={16} />
+                </button>
+              )}
+            </div>
+
+            <div style={{ fontSize: 13.5, color: 'var(--ink-muted)', lineHeight: 1.5 }}>
+              {lang === 'ar'
+                ? `تم رفع النسخة رقم (#${updateInfo.version}) على GitHub. هل تريد التحديث الآن بدون حذف التطبيق أو بياناتك؟`
+                : `Build (#${updateInfo.version}) is available on GitHub. Update now without losing your data?`}
+            </div>
+
+            <div style={{ display: 'flex', gap: 8, marginTop: 4 }}>
+              <button
+                className="btn btn-primary"
+                style={{ flex: 1 }}
+                disabled={updating}
+                onClick={handleApplyUpdate}
+              >
+                {updating
+                  ? (lang === 'ar' ? 'جاري التحميل...' : 'Downloading...')
+                  : (lang === 'ar' ? 'تحديث الآن' : 'Update Now')}
+              </button>
+              {!updating && (
+                <button
+                  className="btn"
+                  style={{ flex: 1 }}
+                  onClick={() => setUpdateInfo(null)}
+                >
+                  {lang === 'ar' ? 'الاستمرار بالقديمة' : 'Keep Current'}
+                </button>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
 
       {flashlight && (
         <div className="flashlight-overlay" onClick={() => setFlashlight(false)}>
