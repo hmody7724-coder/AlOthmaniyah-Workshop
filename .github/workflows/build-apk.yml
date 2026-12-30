@@ -22,6 +22,17 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python image tools
+        run: pip install requests pillow
+
+      - name: Fetch and compress realistic tool images (WebP)
+        run: python scripts/fetch_tool_images.py
+
       - name: Setup Java JDK 21
         uses: actions/setup-java@v6
         with:
